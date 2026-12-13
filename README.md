@@ -5,7 +5,7 @@
 
 <!-- Dynamic Animated Typing Subtitle -->
 <a href="https://github.com/tufaful">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=Building+Scalable+Web%2C+Mobile+%26+Offline-First+Systems;Flutter+%E2%80%A2+React+Native+%E2%80%A2+Android+(Kotlin%2FJava);React+19+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Express+%E2%80%A2+Laravel;SQL+(PostgreSQL%2C+MySQL%2C+SQLite)+%26+NoSQL+(Firebase%2C+IndexedDB);Enterprise+POS%2C+HR+Payroll+%26+Mobile+Ledger+Software" alt="Animated Typing Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=Building+Scalable+Web%2C+Mobile+%26+Offline-First+Systems;Android+(Kotlin%2FCompose)+%E2%80%A2+Flutter+%E2%80%A2+React+Native;React+19+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Express+%E2%80%A2+Laravel;SQL+(PostgreSQL%2C+MySQL%2C+SQLite)+%26+NoSQL+(Firebase%2C+IndexedDB);POS%2C+Biometric+Face+AI%2C+HR+Payroll+%26+Mobile+Ledger+Apps" alt="Animated Typing Banner" />
 </a>
 
 <p align="center">
@@ -31,16 +31,17 @@
 
 ### About Me
 
-Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** based in Bangladesh. I engineer fast, resilient, and user-centric software—ranging from **offline-first web applications** and **corporate HR & payroll platforms** to **native Android & cross-platform mobile apps**.
+Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** based in Bangladesh. I engineer fast, resilient, and user-centric software—ranging from **offline-first web platforms** and **corporate HR & payroll systems** to **on-device biometric Android kiosks** and **cross-platform mobile apps**.
 
 - 🔭 **Featured Work:**
-  - **[Shop Management Pro](https://github.com/tufaful/Shop-Management-Pro)** — Offline-first POS, inventory, barcode/QR billing & retail ERP suite ([Live on GitHub Pages](https://tufaful.github.io/Shop-Management-Pro/) • [Netlify](https://shopmanagementpro.netlify.app/))
+  - **[Shop Management Pro](https://github.com/tufaful/Shop-Management-Pro)** — Offline-first POS, inventory, barcode/QR billing & retail ERP suite ([GitHub Pages](https://tufaful.github.io/Shop-Management-Pro/) • [Netlify](https://shopmanagementpro.netlify.app/))
+  - **[AttendGate](https://github.com/tufaful/AttendGate)** — 100% Offline Biometric Face (`FaceNet 512` TFLite) & Multi-Modal Attendance Terminal for Android ([Signed APK Releases](https://github.com/tufaful/AttendGate/releases))
   - **[PayrollMS](https://github.com/tufaful/PayrollMS)** — Full-stack Corporate HR, Biometric Attendance & Payroll Management System built with React 19, TypeScript, Express & SQLite
   - **[Tally Khata Pro](https://github.com/tufaful/Tally-Khata-Pro)** — Native Android digital ledger & due management app crafted in Kotlin, Jetpack Compose & Room DB
-- 📱 **Mobile Craft:** Developing smooth mobile experiences with **Flutter (Dart), React Native, and Native Android (Kotlin / Java)**
+- 📱 **Mobile Craft:** Developing smooth mobile experiences with **Native Android (Kotlin, Jetpack Compose & Java), Flutter (Dart), and React Native**
 - 🌐 **Web & Backend:** Building scalable platforms with **React, Next.js, TypeScript, Tailwind CSS, Node.js, Express, Laravel & Python**
-- 🗄️ **Data & Offline Architecture:** Designing reliable **SQL** (`PostgreSQL`, `MySQL`, `SQLite`) and **NoSQL** (`MongoDB`, `Supabase`, `Firebase`, `IndexedDB`) systems
-- 💡 **Core Focus:** Clean UI/UX, RBAC & multi-sheet Excel reporting, thermal receipt printing, PWA/Service Workers, and bilingual (`EN / BN`) software for real-world businesses
+- 🗄️ **Data & Offline Architecture:** Designing reliable **SQL** (`PostgreSQL`, `MySQL`, `SQLite`, `Room DB`) and **NoSQL** (`MongoDB`, `Supabase`, `Firebase`, `IndexedDB`) systems
+- 💡 **Core Focus:** On-device AI (`TensorFlow Lite`), RBAC & multi-sheet Excel reporting, thermal receipt printing, PWA/Service Workers, and bilingual (`EN / BN`) software for real-world businesses
 - 📬 **Reach Me:** [tufaful.inbox@gmail.com](mailto:tufaful.inbox@gmail.com)
 
 ---
@@ -54,18 +55,18 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
       <p>Building responsive, high-speed web applications using <strong>React 19, Next.js, TypeScript &amp; Tailwind CSS</strong> backed by modular <strong>Node.js, Express, Laravel, or Python</strong> APIs and Dockerized deployments.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>📱 Mobile App Development</h4>
-      <p>Creating cross-platform &amp; native mobile apps with <strong>Flutter (Dart), React Native, and Android (Kotlin, Jetpack Compose &amp; Java)</strong>—focused on offline reliability, Material 3 UI, and smooth performance.</p>
+      <h4>📱 Mobile &amp; Edge-AI App Development</h4>
+      <p>Creating native &amp; cross-platform apps with <strong>Android (Kotlin, Jetpack Compose &amp; Java), Flutter (Dart), and React Native</strong>—including on-device <strong>TensorFlow Lite</strong> face recognition, USB OTG hardware, and Material 3 UI.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🗄️ Database &amp; Offline Architecture</h4>
-      <p>Structuring scalable schemas across <strong>PostgreSQL, MySQL, SQLite, MongoDB &amp; Supabase</strong>, alongside client-side <strong>IndexedDB</strong>, <strong>Room DB</strong>, and seamless Firebase cloud sync workflows.</p>
+      <p>Structuring scalable schemas across <strong>PostgreSQL, MySQL, SQLite, MongoDB &amp; Supabase</strong>, alongside client-side <strong>IndexedDB</strong>, <strong>Room DB</strong>, encrypted backups, and Firebase cloud sync workflows.</p>
     </td>
     <td width="50%" valign="top">
       <h4>⚡ Enterprise &amp; Business Software</h4>
-      <p>Engineering practical systems featuring POS &amp; barcode/QR billing, corporate HR &amp; payroll automation, customer due tracking, split payments (Cash, Bank, MFS), thermal receipt printing, and bilingual <strong>EN / BN</strong> UI.</p>
+      <p>Engineering practical systems featuring POS &amp; barcode/QR billing, biometric attendance terminals, corporate HR &amp; payroll automation, due ledgers, split payments (Cash, Bank, MFS), thermal printing, and bilingual <strong>EN / BN</strong> UI.</p>
     </td>
   </tr>
 </table>
@@ -119,7 +120,7 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
       <sub>
         <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
         <img src="https://img.shields.io/badge/Room_DB-009688?style=flat-square&logo=android&logoColor=white" alt="Room DB" />
-        &nbsp;<code>Flutter</code> • <code>React Native</code>
+        <img src="https://img.shields.io/badge/TFLite_AI-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow Lite" />
       </sub>
     </td>
     <td width="50%" valign="top">
@@ -146,12 +147,12 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
       <p>
         <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
         <img src="https://img.shields.io/badge/Offline--First_Sync-6366F1?style=flat-square" alt="Offline-First" />
-        <img src="https://img.shields.io/badge/Service_Workers-10B981?style=flat-square" alt="Service Workers" />
+        <img src="https://img.shields.io/badge/On--Device_Face_AI-10B981?style=flat-square" alt="On-Device Face AI" />
         <img src="https://img.shields.io/badge/RBAC_%26_Payroll-0F172A?style=flat-square" alt="RBAC and Payroll" />
         <img src="https://img.shields.io/badge/REST_APIs-1E293B?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
         <img src="https://img.shields.io/badge/Bilingual_UI_(EN%2FBN)-334155?style=flat-square" alt="Bilingual UI" />
       </p>
-      <sub><code>Progressive Web Apps</code> • <code>Cloud Sync</code> • <code>Excel / Thermal Print</code></sub>
+      <sub><code>Progressive Web Apps</code> • <code>Biometric Kiosks</code> • <code>Excel / Thermal Print</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4>🛠️ Build, DevOps &amp; Workflow</h4>
@@ -182,7 +183,7 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
 | **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript_(ES6%2B)-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 | **Web Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
 | **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-1E293B?style=flat-square&logo=fastapi&logoColor=white) |
-| **Mobile Development** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin_Android-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Java](https://img.shields.io/badge/Java_Android-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| **Mobile & Edge AI** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin_Android-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Java](https://img.shields.io/badge/Java_Android-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | **Databases & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![Firebase](https://img.shields.io/badge/Firebase_%2F_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![IndexedDB](https://img.shields.io/badge/IndexedDB-4F46E5?style=flat-square&logo=databricks&logoColor=white) ![Room DB](https://img.shields.io/badge/Room_DB-009688?style=flat-square) |
 | **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![PWA](https://img.shields.io/badge/Progressive_Web_Apps-5A0FC8?style=flat-square&logo=pwa&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square) ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=black) |
 
@@ -196,6 +197,9 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
 
 <a href="https://github.com/tufaful/Shop-Management-Pro">
   <img src="https://github-stats-extended.vercel.app/api/pin/?username=tufaful&repo=Shop-Management-Pro&theme=transparent&title_color=6366F1&icon_color=10B981&text_color=7D8590&border_color=30363D" alt="Shop Management Pro Pin" />
+</a>
+<a href="https://github.com/tufaful/AttendGate">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=tufaful&repo=AttendGate&theme=transparent&title_color=6366F1&icon_color=10B981&text_color=7D8590&border_color=30363D" alt="AttendGate Pin" />
 </a>
 <a href="https://github.com/tufaful/PayrollMS">
   <img src="https://github-stats-extended.vercel.app/api/pin/?username=tufaful&repo=PayrollMS&theme=transparent&title_color=6366F1&icon_color=10B981&text_color=7D8590&border_color=30363D" alt="PayrollMS Pin" />
@@ -228,6 +232,22 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
       </p>
     </td>
     <td width="50%" valign="top">
+      <h4>🪪 AttendGate — Offline Biometric Attendance Terminal</h4>
+      <p>
+        100% offline biometric face &amp; multi-modal attendance kiosk for Android built with <strong>Kotlin 2.4, FaceNet 512 (TFLite), Room DB &amp; Material 3</strong>. Features anti-spoofing liveness, USB OTG fingerprint &amp; rotating HMAC-SHA256 QR fallbacks, bilingual EN/BN voice feedback, 4-role RBAC, and ERP/ZKTeco payroll exports.
+      </p>
+      <p>
+        <a href="https://github.com/tufaful/AttendGate/releases">
+          <img src="https://img.shields.io/badge/SIGNED_APK-10B981?style=flat-square&logo=android&logoColor=white" alt="Download Signed APK" />
+        </a>
+        <a href="https://github.com/tufaful/AttendGate">
+          <img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🏢 PayrollMS — Corporate HR &amp; Payroll</h4>
       <p>
         Full-stack corporate HR, attendance &amp; payroll management platform for Bangladesh organizations built with <strong>React 19, TypeScript, Express, Node.js SQLite &amp; Docker</strong>. Supports biometric attendance, shift rosters, overtime &amp; bonus calculation, 14-view reporting, multi-sheet Excel exports, and granular RBAC.
@@ -238,10 +258,8 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
         </a>
       </p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>📒 Tally Khata Pro — Native Android Ledger &amp; Due Manager</h4>
+    <td width="50%" valign="top">
+      <h4>📒 Tally Khata Pro — Native Android Ledger</h4>
       <p>
         Offline-first digital ledger, bookkeeping, and customer due management application for Android built with <strong>Kotlin 2.0+, Jetpack Compose, Room DB, and Material Design 3</strong>. Crafted for shopkeepers and small businesses to track daily dues, customer credit histories, and payment records reliably on mobile.
       </p>
@@ -307,8 +325,8 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
     <img src="https://img.shields.io/badge/Shop_Management_Pro-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Shop Management Pro" />
   </a>
   &nbsp;
-  <a href="https://github.com/tufaful/PayrollMS">
-    <img src="https://img.shields.io/badge/PayrollMS-059669?style=for-the-badge&logo=react&logoColor=white" alt="PayrollMS" />
+  <a href="https://github.com/tufaful/AttendGate/releases">
+    <img src="https://img.shields.io/badge/AttendGate-059669?style=for-the-badge&logo=android&logoColor=white" alt="AttendGate" />
   </a>
 </p>
 
