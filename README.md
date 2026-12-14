@@ -5,7 +5,7 @@
 
 <!-- Dynamic Animated Typing Subtitle -->
 <a href="https://github.com/tufaful">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=Building+Scalable+Web%2C+Mobile+%26+Offline-First+Systems;Android+(Kotlin%2FCompose)+%E2%80%A2+Flutter+%E2%80%A2+React+Native;React+19+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Express+%E2%80%A2+Laravel;SQL+(PostgreSQL%2C+MySQL%2C+SQLite)+%26+NoSQL+(Firebase%2C+IndexedDB);FaceNet+AI+%E2%80%A2+POS+%E2%80%A2+HR+Payroll+%E2%80%A2+Mobile+Ledgers" alt="Animated Typing Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=Building+Scalable+Web%2C+Mobile+%26+Offline-First+Systems;Shop+Management+Pro+%E2%80%A2+Enterprise+POS+%26+ERP;Android+(Kotlin%2FCompose)+%E2%80%A2+Flutter+%E2%80%A2+React+Native;React+19+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Express+%E2%80%A2+Laravel;SQL+(PostgreSQL%2C+MySQL%2C+SQLite)+%26+NoSQL+(Firebase%2C+IndexedDB)" alt="Animated Typing Banner" />
 </a>
 
 <p align="center">
@@ -31,17 +31,17 @@
 
 ### About Me
 
-Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** based in Bangladesh. I engineer high-speed, offline-first systems, on-device AI tools, and enterprise platforms—spanning **biometric Android terminals**, **offline-first retail POS software**, **corporate HR & payroll systems**, and **responsive web platforms**.
+Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** based in Bangladesh. I engineer high-speed, offline-first systems, on-device AI tools, and enterprise platforms—specializing in **[Shop Management Pro](https://github.com/tufaful/Shop-Management-Pro)** (Offline-First POS, Invoicing & Retail ERP Suite), **biometric Android terminals**, and **corporate HR systems**.
 
 - 🔭 **Project Library Highlights:**
+  - **[Shop Management Pro](https://github.com/tufaful/Shop-Management-Pro)** — Flagship Offline-First POS, Invoicing, Inventory & Retail ERP Suite with **33+ Business Modules**, Barcode/QR Billing, Thermal Printing & IndexedDB storage ([Live Demo on Netlify](https://shopmanagementpro.netlify.app/) • [GitHub Pages](https://tufaful.github.io/Shop-Management-Pro/))
   - **[AttendGate](https://github.com/tufaful/AttendGate)** — 100% Offline Biometric Face Recognition (`FaceNet 512` TFLite), Multi-Modal Kiosk & Attendance Terminal for Android [![AttendGate Release](https://img.shields.io/github/v/release/tufaful/AttendGate?style=flat-square&color=10B981&label=v)](https://github.com/tufaful/AttendGate/releases)
   - **[Tally Khata Pro](https://github.com/tufaful/Tally-Khata-Pro)** — Native Android Digital Ledger & Due Management App with automated CI/CD releases [![TallyKhata Release](https://img.shields.io/github/v/release/tufaful/Tally-Khata-Pro?style=flat-square&color=10B981&label=v)](https://github.com/tufaful/Tally-Khata-Pro/releases)
-  - **[Shop Management Pro](https://github.com/tufaful/Shop-Management-Pro)** — Offline-First POS, Invoicing, Inventory & Retail ERP Suite ([Live on GitHub Pages](https://tufaful.github.io/Shop-Management-Pro/) • [Netlify App](https://shopmanagementpro.netlify.app/))
   - **[PayrollMS](https://github.com/tufaful/PayrollMS)** — Full-Stack Corporate HR, Shift Rostering & Payroll Management Platform (React 19, Express, SQLite, ExcelJS, Docker)
 - 📱 **Mobile & Edge-AI:** Native Android (Kotlin 2.4, Jetpack Compose, CameraX, Room DB, TensorFlow Lite), Flutter & React Native
 - 🌐 **Web & APIs:** React 19, Next.js, TypeScript, Tailwind CSS, Node.js, Express.js, Laravel & Python
 - 🗄️ **Databases & Offline Architecture:** PostgreSQL, MySQL, SQLite, Room DB, MongoDB, Firebase Firestore & browser-local IndexedDB
-- 💡 **Core Focus:** On-device computer vision, hardware integration (USB OTG fingerprint, thermal printers, barcode scanners), and localized (`EN / BN`) business tools
+- 💡 **Core Focus:** Enterprise POS architecture, hardware integration (USB OTG fingerprint, thermal printers, barcode scanners), and localized (`EN / BN`) business tools
 - 📬 **Reach Me:** [tufaful.inbox@gmail.com](mailto:tufaful.inbox@gmail.com)
 
 ---
@@ -51,22 +51,22 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>🌐 Full-Stack Web Development</h4>
-      <p>Building responsive, high-speed web applications using <strong>React 19, Next.js, TypeScript &amp; Tailwind CSS</strong> backed by modular <strong>Node.js, Express, Laravel, or Python</strong> APIs and Dockerized production pipelines.</p>
+      <h4>🏪 Enterprise POS &amp; Retail ERP (Shop Management Pro)</h4>
+      <p>Architecting robust offline-first POS systems featuring <strong>33+ modules</strong>, camera &amp; USB barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing, <code>IndexedDB</code> caching, and bilingual <strong>EN / BN</strong> UI.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>📱 Mobile &amp; Edge-AI App Development</h4>
-      <p>Creating native &amp; cross-platform apps with <strong>Android (Kotlin, Jetpack Compose, CameraX), Flutter &amp; React Native</strong>—featuring on-device <strong>TensorFlow Lite</strong> face embeddings, USB OTG hardware &amp; Material 3 UI.</p>
+      <h4>🌐 Full-Stack Web Development</h4>
+      <p>Building responsive, high-speed web applications using <strong>React 19, Next.js, TypeScript &amp; Tailwind CSS</strong> backed by modular <strong>Node.js, Express, Laravel, or Python</strong> APIs and Dockerized production pipelines.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🗄️ Database &amp; Offline Architecture</h4>
-      <p>Structuring scalable schemas across <strong>PostgreSQL, MySQL, SQLite, MongoDB &amp; Supabase</strong>, alongside client-side <strong>IndexedDB</strong>, <strong>Room DB</strong>, encrypted backups, and Firebase cloud sync workflows.</p>
+      <h4>📱 Mobile &amp; Edge-AI App Development</h4>
+      <p>Creating native &amp; cross-platform apps with <strong>Android (Kotlin, Jetpack Compose, CameraX), Flutter &amp; React Native</strong>—featuring on-device <strong>TensorFlow Lite</strong> face embeddings, USB OTG hardware &amp; Material 3 UI.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚡ Enterprise &amp; Business Software</h4>
-      <p>Engineering real-world software featuring POS &amp; barcode/QR billing, biometric attendance kiosks, corporate payroll automation, customer due ledgers, thermal printing, and bilingual <strong>EN / BN</strong> UI.</p>
+      <h4>🗄️ Database &amp; Offline Architecture</h4>
+      <p>Structuring scalable schemas across <strong>PostgreSQL, MySQL, SQLite, MongoDB &amp; Supabase</strong>, alongside client-side <strong>IndexedDB</strong>, <strong>Room DB</strong>, encrypted backups, and Firebase cloud sync workflows.</p>
     </td>
   </tr>
 </table>
@@ -238,16 +238,16 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>🏪 Shop Management Pro</h4>
+      <h4>🏪 Shop Management Pro (Flagship ERP &amp; POS)</h4>
       <p>
         Offline-first POS, inventory, invoicing, and retail ERP suite with <strong>33+ business modules</strong>. Includes HTML5 camera &amp; USB/Bluetooth barcode/QR scanning, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), <code>IndexedDB</code> client storage, Firebase sync, and bilingual (EN/BN) UI.
       </p>
       <p>
+        <a href="https://shopmanagementpro.netlify.app/">
+          <img src="https://img.shields.io/badge/NETLIFY_DEMO-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Live Demo on Netlify" />
+        </a>
         <a href="https://tufaful.github.io/Shop-Management-Pro/">
           <img src="https://img.shields.io/badge/GITHUB_PAGES-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo on GitHub Pages" />
-        </a>
-        <a href="https://shopmanagementpro.netlify.app/">
-          <img src="https://img.shields.io/badge/NETLIFY_APP-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Live Demo on Netlify" />
         </a>
         <a href="https://github.com/tufaful/Shop-Management-Pro">
           <img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
@@ -344,7 +344,7 @@ Hi there! 👋 I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Develop
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   &nbsp;
-  <a href="https://tufaful.github.io/Shop-Management-Pro/">
+  <a href="https://shopmanagementpro.netlify.app/">
     <img src="https://img.shields.io/badge/Shop_Management_Pro-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Shop Management Pro" />
   </a>
   &nbsp;
