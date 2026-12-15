@@ -33,20 +33,16 @@
 Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from Bangladesh. I build fast, offline-first business platforms, on-device biometric AI terminals, and enterprise retail & HR software engineered for real-world reliability.
 
 - 🌐 **Live Portfolio & Docs:** [tufaful.github.io](https://tufaful.github.io/) — Dynamic GitHub documentation & portfolio portal
-- 🏪 **Flagship Work:** [Shop Management Pro](https://github.com/tufaful/Shop-Management-Pro) (35+ module Web ERP & Android APK), [AttendGate](https://github.com/tufaful/AttendGate) (Offline FaceNet 512 Android Kiosk), [PayrollMS](https://github.com/tufaful/PayrollMS) (ZKTeco HR & Payroll), and [Tally Khata Pro](https://github.com/tufaful/Tally-Khata-Pro) (Android Due Ledger)
-- 📱 **Mobile & Edge-AI:** Kotlin 2.4, Jetpack Compose, CameraX, Room DB, TensorFlow Lite, Google ML Kit, Flutter & React Native
-- 💻 **Web & Backend:** React 19, TypeScript 7.0, Vite 8.3, Next.js, Tailwind CSS v4, Node.js 22.5+, Express, Laravel & Python
-- 🗄️ **Data & Offline Sync:** SQLite (`node:sqlite` & Room), IndexedDB, PostgreSQL, MySQL, MongoDB, Supabase & Firebase
 - 📬 **Contact:** [tufaful.inbox@gmail.com](mailto:tufaful.inbox@gmail.com)
 
 ---
 
 ## What I Do
 
-- **🏪 Enterprise POS & Retail ERP (Web + Android APK)** — Offline-first retail suites with 35+ modules, 12-tab enterprise reporting, barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), and bilingual EN/BN interfaces.
-- **📱 Mobile & On-Device Edge-AI** — Native Android apps with Kotlin, Jetpack Compose, CameraX, TensorFlow Lite (FaceNet 512), liveness anti-spoofing, USB OTG biometric hardware, and CI-verified APK releases.
-- **🌐 Full-Stack Web & Corporate HR Systems** — Type-safe React 19, TypeScript 7.0, and Node.js 22.5+ platforms with ZKTeco `attlog` biometric log parsing, shift rostering, multi-sheet Excel exports, RBAC, and Docker deployment.
-- **🗄️ Hybrid Offline-First Architecture** — Reliable local storage (IndexedDB, Room DB, SQLite) paired with encrypted backups and cloud SQL sync for uninterrupted operations.
+- **🏪 Enterprise POS & Retail ERP (Web + Android APK)** — Building offline-first retail suites like [Shop Management Pro](https://github.com/tufaful/Shop-Management-Pro) featuring 35+ modules, 12-tab enterprise reporting, barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, and pre-built Android APKs.
+- **📱 Mobile & On-Device Edge-AI** — Engineering native and cross-platform apps like [AttendGate](https://github.com/tufaful/AttendGate) and [Tally Khata Pro](https://github.com/tufaful/Tally-Khata-Pro) with Kotlin 2.4, Jetpack Compose, CameraX, Room DB, TensorFlow Lite (FaceNet 512), Google ML Kit, Flutter & React Native—supporting liveness anti-spoofing, USB OTG hardware, and CI-verified APK releases.
+- **🌐 Full-Stack Web & Corporate HR Systems** — Developing type-safe platforms such as [PayrollMS](https://github.com/tufaful/PayrollMS) and [tufaful.github.io](https://tufaful.github.io/) with React 19, TypeScript 7.0, Vite 8.3, Next.js, Tailwind CSS v4, Node.js 22.5+, Express, Laravel & Python—featuring ZKTeco `attlog` parsing, shift rostering, multi-sheet Excel exports, RBAC, and Docker deployment.
+- **🗄️ Data & Hybrid Offline-First Architecture** — Designing reliable local-first storage and cloud sync pipelines across SQLite (`node:sqlite` & Room DB), IndexedDB, PostgreSQL, MySQL, MongoDB, Supabase & Firebase with encrypted backups for uninterrupted operations.
 
 ---
 
