@@ -126,19 +126,11 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 
 ## Project Library
 
-<div align="center">
-
-<a href="https://github.com/tufaful/Shop-Management-Pro"><img src="https://github-stats-extended.vercel.app/api/pin/?username=tufaful&repo=Shop-Management-Pro&theme=transparent&title_color=6366F1&icon_color=10B981&text_color=64748B&border_color=D0D7DE" alt="Shop Management Pro Pin" /></a>
-<a href="https://github.com/tufaful/AttendGate"><img src="https://github-stats-extended.vercel.app/api/pin/?username=tufaful&repo=AttendGate&theme=transparent&title_color=6366F1&icon_color=10B981&text_color=64748B&border_color=D0D7DE" alt="AttendGate Pin" /></a>
-<a href="https://github.com/tufaful/PayrollMS"><img src="https://github-stats-extended.vercel.app/api/pin/?username=tufaful&repo=PayrollMS&theme=transparent&title_color=6366F1&icon_color=10B981&text_color=64748B&border_color=D0D7DE" alt="PayrollMS Pin" /></a>
-<a href="https://github.com/tufaful/Tally-Khata-Pro"><img src="https://github-stats-extended.vercel.app/api/pin/?username=tufaful&repo=Tally-Khata-Pro&theme=transparent&title_color=6366F1&icon_color=10B981&text_color=64748B&border_color=D0D7DE" alt="Tally Khata Pro Pin" /></a>
-<a href="https://github.com/tufaful/tufaful.github.io"><img src="https://github-stats-extended.vercel.app/api/pin/?username=tufaful&repo=tufaful.github.io&theme=transparent&title_color=6366F1&icon_color=10B981&text_color=64748B&border_color=D0D7DE" alt="tufaful.github.io Pin" /></a>
-
-</div>
-
-### 🏪 Shop Management Pro — Flagship ERP, POS & Android APK
+### 🏪 [Shop Management Pro — Flagship ERP, POS & Android APK](https://github.com/tufaful/Shop-Management-Pro)
 
 <p>
+  <a href="https://github.com/tufaful/Shop-Management-Pro/stargazers"><img src="https://img.shields.io/github/stars/tufaful/Shop-Management-Pro?style=flat-square&logo=github&color=6366F1" alt="Shop Management Pro Stars" /></a>
+  <a href="https://github.com/tufaful/Shop-Management-Pro"><img src="https://img.shields.io/github/languages/top/tufaful/Shop-Management-Pro?style=flat-square&color=E34F26" alt="Shop Management Pro Top Language" /></a>
   <a href="https://shopmanagementpro.netlify.app/"><img src="https://img.shields.io/badge/NETLIFY_DEMO-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify Demo" /></a>
   <a href="https://tufaful.github.io/Shop-Management-Pro/"><img src="https://img.shields.io/badge/GITHUB_PAGES-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="GitHub Pages Demo" /></a>
   <a href="https://github.com/tufaful/Shop-Management-Pro/blob/main/Shop_Management_Pro_v1.0.0.APK"><img src="https://img.shields.io/badge/ANDROID_APK-v1.0.0-10B981?style=flat-square&logo=android&logoColor=white" alt="Download Android APK" /></a>
@@ -148,9 +140,11 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **35+ business modules**, a **12-sub-tab Enterprise Reports Hub**, and a **pre-built Android APK**.
 - **Highlights:** Courier/COD tracking, Fixed Assets, Warranty Center, camera & USB/Bluetooth barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, and hybrid IndexedDB + PostgreSQL/Supabase sync.
 
-### 🪪 AttendGate — Offline Biometric Attendance Terminal
+### 🪪 [AttendGate — Offline Biometric Attendance Terminal](https://github.com/tufaful/AttendGate)
 
 <p>
+  <a href="https://github.com/tufaful/AttendGate/stargazers"><img src="https://img.shields.io/github/stars/tufaful/AttendGate?style=flat-square&logo=github&color=6366F1" alt="AttendGate Stars" /></a>
+  <a href="https://github.com/tufaful/AttendGate"><img src="https://img.shields.io/github/languages/top/tufaful/AttendGate?style=flat-square&color=7F52FF" alt="AttendGate Top Language" /></a>
   <a href="https://github.com/tufaful/AttendGate/releases"><img src="https://img.shields.io/github/v/release/tufaful/AttendGate?style=flat-square&color=10B981&label=RELEASE" alt="AttendGate Release" /></a>
   <a href="https://github.com/tufaful/AttendGate"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
 </p>
@@ -158,18 +152,22 @@ Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **
 100% offline biometric face recognition and multi-modal attendance kiosk for **Android 7.0+ (API 24+)** built with Kotlin 2.4, FaceNet 512 (TFLite), CameraX, Room DB, and Material 3.
 - **Highlights:** Rich terminal result overlays & animations, anti-spoofing liveness checks, USB OTG fingerprint & rotating HMAC-SHA256 QR fallbacks, bilingual EN/BN voice feedback, 4-role RBAC, ERP/ZKTeco exports, and automated CI lint & APK verification.
 
-### 🏢 PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)
+### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
 
 <p>
+  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
   <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
 </p>
 
 Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
 - **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
 
-### 📒 Tally Khata Pro — Native Android Due Manager
+### 📒 [Tally Khata Pro — Native Android Due Manager](https://github.com/tufaful/Tally-Khata-Pro)
 
 <p>
+  <a href="https://github.com/tufaful/Tally-Khata-Pro/stargazers"><img src="https://img.shields.io/github/stars/tufaful/Tally-Khata-Pro?style=flat-square&logo=github&color=6366F1" alt="Tally Khata Pro Stars" /></a>
+  <a href="https://github.com/tufaful/Tally-Khata-Pro"><img src="https://img.shields.io/github/languages/top/tufaful/Tally-Khata-Pro?style=flat-square&color=7F52FF" alt="Tally Khata Pro Top Language" /></a>
   <a href="https://github.com/tufaful/Tally-Khata-Pro/releases"><img src="https://img.shields.io/github/v/release/tufaful/Tally-Khata-Pro?style=flat-square&color=10B981&label=RELEASE" alt="Tally Khata Pro Release" /></a>
   <a href="https://github.com/tufaful/Tally-Khata-Pro"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
 </p>
@@ -177,9 +175,12 @@ Full-stack corporate HR, attendance, and payroll platform built with React 19, T
 Offline-first digital ledger and customer credit manager for **Android 7.0+** crafted in Kotlin 2.0+, Jetpack Compose, Room DB, DataStore, and Material Design 3.
 - **Highlights:** Built for daily shopkeepers with PIN lock protection, lifecycle-aware state handling, ProGuard/R8 release shrinking, MIT license, and automated GitHub Actions APK releases.
 
-### 🌐 tufaful.github.io — Dynamic GitHub Documentation & Portfolio Site
+### 🌐 [tufaful.github.io — Dynamic GitHub Documentation & Portfolio Site](https://github.com/tufaful/tufaful.github.io)
 
 <p>
+  <a href="https://github.com/tufaful/tufaful.github.io/stargazers"><img src="https://img.shields.io/github/stars/tufaful/tufaful.github.io?style=flat-square&logo=github&color=6366F1" alt="tufaful.github.io Stars" /></a>
+  <a href="https://github.com/tufaful/tufaful.github.io/network/members"><img src="https://img.shields.io/github/forks/tufaful/tufaful.github.io?style=flat-square&color=475569" alt="tufaful.github.io Forks" /></a>
+  <a href="https://github.com/tufaful/tufaful.github.io"><img src="https://img.shields.io/github/languages/top/tufaful/tufaful.github.io?style=flat-square&color=CA8A04" alt="tufaful.github.io Top Language" /></a>
   <a href="https://tufaful.github.io/"><img src="https://img.shields.io/badge/LIVE_PORTAL-tufaful.github.io-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Portal" /></a>
   <a href="https://github.com/tufaful/tufaful.github.io/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/tufaful/tufaful.github.io/deploy.yml?style=flat-square&label=DEPLOY" alt="Deployment Status" /></a>
   <a href="https://github.com/tufaful/tufaful.github.io"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
