@@ -18,7 +18,7 @@
   <a href="https://tufaful.github.io/"><b>Live Site</b></a> ·
   <a href="#about-me"><b>About</b></a> ·
   <a href="#what-i-do"><b>What I Do</b></a> ·
-  <a href="#libraries--tech-stack"><b>Tech Stack</b></a> ·
+  <a href="#technology--capability-matrix"><b>Tech Stack</b></a> ·
   <a href="#project-library"><b>Projects</b></a> ·
   <a href="#github-analytics"><b>Analytics</b></a> ·
   <a href="#lets-connect"><b>Connect</b></a>
@@ -50,67 +50,7 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 
 ---
 
-## Libraries & Tech Stack
-
-#### 💻 Programming Languages
-<p>
-  <a href="https://kotlinlang.org/"><img src="https://skillicons.dev/icons?i=kotlin" height="38" alt="Kotlin" /></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" height="38" alt="TypeScript" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="38" alt="JavaScript" /></a>
-  <a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart" height="38" alt="Dart" /></a>
-  <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" height="38" alt="Java" /></a>
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" height="38" alt="Python" /></a>
-  <a href="https://www.php.net/"><img src="https://skillicons.dev/icons?i=php" height="38" alt="PHP" /></a>
-  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" height="38" alt="C" /></a>
-  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="38" alt="C++" /></a>
-</p>
-
-#### 🌐 Web, Mobile & Databases
-<p>
-  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="38" alt="React" /></a>
-  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" height="38" alt="Next.js" /></a>
-  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" height="38" alt="Tailwind CSS" /></a>
-  <a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" height="38" alt="Vite" /></a>
-  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" height="38" alt="Node.js" /></a>
-  <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" height="38" alt="Express.js" /></a>
-  <a href="https://laravel.com/"><img src="https://skillicons.dev/icons?i=laravel" height="38" alt="Laravel" /></a>
-  <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" height="38" alt="Android Studio" /></a>
-  <a href="https://flutter.dev/"><img src="https://skillicons.dev/icons?i=flutter" height="38" alt="Flutter" /></a>
-</p>
-<p>
-  <a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" height="38" alt="SQLite" /></a>
-  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="38" alt="PostgreSQL" /></a>
-  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="38" alt="MySQL" /></a>
-  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" height="38" alt="MongoDB" /></a>
-  <a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" height="38" alt="Supabase" /></a>
-  <a href="https://firebase.google.com/"><img src="https://skillicons.dev/icons?i=firebase" height="38" alt="Firebase" /></a>
-  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="38" alt="Docker" /></a>
-  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" height="38" alt="GitHub Actions" /></a>
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="38" alt="Git" /></a>
-</p>
-
-#### 📚 Core Libraries, Edge-AI & Enterprise Capabilities
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow Lite" />
-  <img src="https://img.shields.io/badge/Google_ML_Kit-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ML Kit" />
-  <img src="https://img.shields.io/badge/CameraX-34A853?style=flat-square&logo=android&logoColor=white" alt="CameraX" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Room_DB-009688?style=flat-square&logo=sqlite&logoColor=white" alt="Room DB" />
-  <img src="https://img.shields.io/badge/DataStore-3DDC84?style=flat-square&logo=android&logoColor=black" alt="DataStore" />
-  <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript_7.0-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 7.0" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS_4.3-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS 4.3" />
-  <img src="https://img.shields.io/badge/Node_SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="Node SQLite" />
-  <img src="https://img.shields.io/badge/ExcelJS-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="ExcelJS" />
-  <img src="https://img.shields.io/badge/SheetJS_%28XLSX%29-107C41?style=flat-square" alt="SheetJS" />
-  <img src="https://img.shields.io/badge/Offline--First_Sync-6366F1?style=flat-square" alt="Offline-First Sync" />
-  <img src="https://img.shields.io/badge/ZKTeco_Attlog_Parser-0F172A?style=flat-square" alt="ZKTeco Attlog Parser" />
-  <img src="https://img.shields.io/badge/PWA_%26_Android_APK-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA and Android APK" />
-  <img src="https://img.shields.io/badge/Bilingual_UI_%28EN%2FBN%29-334155?style=flat-square" alt="Bilingual UI EN and BN" />
-</p>
-
-<details>
-<summary><strong>📋 Click to View Full Technology &amp; Capability Matrix</strong></summary>
+## Technology & Capability Matrix
 
 | Category | Technologies, Libraries & Frameworks |
 | :--- | :--- |
@@ -119,8 +59,6 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 | **Web & Full-Stack** | ![React 19](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS 4.3](https://img.shields.io/badge/Tailwind_CSS_4.3-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![Node.js 22.5+](https://img.shields.io/badge/Node.js_22.5%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Vite 8.3](https://img.shields.io/badge/Vite_8.3-646CFF?style=flat-square&logo=vite&logoColor=white) ![Vanilla ES Modules](https://img.shields.io/badge/Vanilla_ES_Modules-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | **Databases & Offline** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![IndexedDB](https://img.shields.io/badge/IndexedDB-4F46E5?style=flat-square&logo=databricks&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
 | **Enterprise & DevOps** | ![ExcelJS](https://img.shields.io/badge/ExcelJS-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![ZKTeco Attlog Parser](https://img.shields.io/badge/ZKTeco_Attlog_Parser-0F172A?style=flat-square) ![PWA](https://img.shields.io/badge/Progressive_Web_Apps-5A0FC8?style=flat-square&logo=pwa&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions CI/CD](https://img.shields.io/badge/GitHub_Actions_CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-
-</details>
 
 ---
 
