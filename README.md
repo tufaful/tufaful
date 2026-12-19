@@ -78,6 +78,20 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **35+ business modules**, a **12-sub-tab Enterprise Reports Hub**, and a **pre-built Android APK**.
 - **Highlights:** Courier/COD tracking, Fixed Assets, Warranty Center, camera & USB/Bluetooth barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, and hybrid IndexedDB + PostgreSQL/Supabase sync.
 
+### 🌐 [tufaful.github.io — Dynamic GitHub Documentation & Portfolio Site](https://github.com/tufaful/tufaful.github.io)
+
+<p>
+  <a href="https://github.com/tufaful/tufaful.github.io/stargazers"><img src="https://img.shields.io/github/stars/tufaful/tufaful.github.io?style=flat-square&logo=github&color=6366F1" alt="tufaful.github.io Stars" /></a>
+  <a href="https://github.com/tufaful/tufaful.github.io/network/members"><img src="https://img.shields.io/github/forks/tufaful/tufaful.github.io?style=flat-square&color=475569" alt="tufaful.github.io Forks" /></a>
+  <a href="https://github.com/tufaful/tufaful.github.io"><img src="https://img.shields.io/github/languages/top/tufaful/tufaful.github.io?style=flat-square&color=3178C6" alt="tufaful.github.io Top Language" /></a>
+  <a href="https://tufaful.github.io/"><img src="https://img.shields.io/badge/LIVE_PORTAL-tufaful.github.io-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Portal" /></a>
+  <a href="https://github.com/tufaful/tufaful.github.io/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/tufaful/tufaful.github.io/deploy.yml?style=flat-square&label=DEPLOY" alt="Deployment Status" /></a>
+  <a href="https://github.com/tufaful/tufaful.github.io"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+Zero-backend, GitBook-inspired **Dynamic GitHub Documentation & Portfolio Portal** powered by Vanilla JS ES Modules and automated GitHub Pages deployment.
+- **Highlights:** Automatically resolves the GitHub owner from the hostname, renders structured README documentation with clean navigation, and is open-sourced under Apache-2.0.
+
 ### 📒 [Tally Khata Pro — Native Android Due Manager](https://github.com/tufaful/Tally-Khata-Pro)
 
 <p>
@@ -100,20 +114,6 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
 - **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
-
-### 🌐 [tufaful.github.io — Dynamic GitHub Documentation & Portfolio Site](https://github.com/tufaful/tufaful.github.io)
-
-<p>
-  <a href="https://github.com/tufaful/tufaful.github.io/stargazers"><img src="https://img.shields.io/github/stars/tufaful/tufaful.github.io?style=flat-square&logo=github&color=6366F1" alt="tufaful.github.io Stars" /></a>
-  <a href="https://github.com/tufaful/tufaful.github.io/network/members"><img src="https://img.shields.io/github/forks/tufaful/tufaful.github.io?style=flat-square&color=475569" alt="tufaful.github.io Forks" /></a>
-  <a href="https://github.com/tufaful/tufaful.github.io"><img src="https://img.shields.io/github/languages/top/tufaful/tufaful.github.io?style=flat-square&color=CA8A04" alt="tufaful.github.io Top Language" /></a>
-  <a href="https://tufaful.github.io/"><img src="https://img.shields.io/badge/LIVE_PORTAL-tufaful.github.io-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Portal" /></a>
-  <a href="https://github.com/tufaful/tufaful.github.io/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/tufaful/tufaful.github.io/deploy.yml?style=flat-square&label=DEPLOY" alt="Deployment Status" /></a>
-  <a href="https://github.com/tufaful/tufaful.github.io"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-</p>
-
-Zero-backend, GitBook-inspired **Dynamic GitHub Documentation & Portfolio Portal** powered by Vanilla JS ES Modules and automated GitHub Pages deployment.
-- **Highlights:** Automatically resolves the GitHub owner from the hostname, renders structured README documentation with clean navigation, and is open-sourced under Apache-2.0.
 
 ### 🪪 [AttendGate — Offline Biometric Attendance Terminal](https://github.com/tufaful/AttendGate)
 
