@@ -1,151 +1,227 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
-import {
-  BASELINE_PROJECTS,
-  PROFILE,
-  type ProjectCategory,
-  type ProjectRecord,
-} from './data/portfolioData';
-import {
-  computePortfolioMetrics,
-  fetchLiveGitHubTelemetry,
-  filterProjectsByCategory,
-  type SyncStatus,
-} from './utils/githubSync';
-import {
-  getAdjacentProjects,
-  parsePortfolioRoute,
-  type PortfolioRoute,
-} from './utils/router';
-import { Header } from './components/Header';
-import { Hero } from './components/Hero';
-import { WorkSection } from './components/WorkSection';
-import { CaseStudyPage } from './components/CaseStudyPage';
-import { CapabilitiesAndStack } from './components/CapabilitiesAndStack';
-import { ContactFooter } from './components/ContactFooter';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { TopBar } from './components/TopBar';
+import { HeroSection } from './components/HeroSection';
+import { ProjectBento } from './components/ProjectBento';
+import { ActivitySection } from './components/ActivitySection';
+import { FooterSection } from './components/FooterSection';
+import { RepoInspectorModal } from './components/RepoInspectorModal';
+import type {
+  GitHubRepo,
+  PortfolioSnapshot,
+  RepoLanguageMaps,
+  SnapshotSource,
+  SortMode,
+  ThemeMode,
+  ViewMode,
+} from './types/github';
+import { fetchAllRepoLanguages, fetchPortfolioSnapshot, GITHUB_OWNER } from './utils/githubApi';
+import { filterEligibleRepos, formatActivityFeed } from './utils/githubLogic';
 
-const DEFAULT_TITLE = 'MD Tufaful Ambia — Full-Stack Web & Mobile Software Engineer';
+const THEME_STORAGE_KEY = 'tufaful_portfolio_theme_v1';
 
-export default function App() {
-  const [projects, setProjects] = useState<ProjectRecord[]>(BASELINE_PROJECTS);
-  const [activeCategory, setActiveCategory] = useState<ProjectCategory>('all');
-  const [syncStatus, setSyncStatus] = useState<SyncStatus>('idle');
-  const [route, setRoute] = useState<PortfolioRoute>(() =>
-    typeof window !== 'undefined' ? parsePortfolioRoute(window.location.hash) : { view: 'home' }
+function getInitialTheme(): ThemeMode {
+  try {
+    const saved = localStorage.getItem(THEME_STORAGE_KEY);
+    if (saved === 'light' || saved === 'dark') {
+      return saved;
+    }
+  } catch {
+    // Ignore storage access errors
+  }
+  return 'dark';
+}
+
+function getRepoSlugFromHash(): string | null {
+  const hash = window.location.hash || '';
+  const match = hash.match(/^#\/repo\/([^/?#]+)/);
+  return match ? decodeURIComponent(match[1]) : null;
+}
+
+export function App() {
+  const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
+  const [snapshot, setSnapshot] = useState<PortfolioSnapshot | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [refreshing, setRefreshing] = useState(false);
+  const [stale, setStale] = useState(false);
+  const [source, setSource] = useState<SnapshotSource>('live');
+  const [rateLimited, setRateLimited] = useState(false);
+  const [resetAt, setResetAt] = useState<number | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  const [repoLanguageMaps, setRepoLanguageMaps] = useState<RepoLanguageMaps>({});
+  const [searchQuery, setSearchQuery] = useState('');
+  const [selectedLanguage, setSelectedLanguage] = useState('All');
+  const [sortMode, setSortMode] = useState<SortMode>('stars');
+  const [viewMode, setViewMode] = useState<ViewMode>('bento');
+  const [inspectedRepoName, setInspectedRepoName] = useState<string | null>(getRepoSlugFromHash);
+
+  // Sync Tailwind v4 .dark class on <html>
+  useEffect(() => {
+    const root = document.documentElement;
+    root.classList.toggle('dark', theme === 'dark');
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, theme);
+    } catch {
+      // Ignore storage errors
+    }
+  }, [theme]);
+
+  const loadRepoLanguages = useCallback(
+    async (repos: GitHubRepo[], force = false, skipNetwork = false) => {
+      if (repos.length === 0) return;
+      try {
+        const langResult = await fetchAllRepoLanguages(repos, { force, skipNetwork });
+        if (Object.keys(langResult.repoLanguageMaps).length > 0) {
+          setRepoLanguageMaps(langResult.repoLanguageMaps);
+        }
+      } catch {
+        // Fallback gracefully to primary repo language in ProjectBento
+      }
+    },
+    []
   );
 
-  const syncGitHub = useCallback(async (force = false) => {
-    setSyncStatus('loading');
-    const result = await fetchLiveGitHubTelemetry(
-      PROFILE.githubUsername,
-      BASELINE_PROJECTS,
-      { force }
-    );
-    setProjects(result.projects);
-    setSyncStatus(result.status);
-  }, []);
+  const loadPortfolio = useCallback(
+    async (force = false) => {
+      if (force) {
+        setRefreshing(true);
+      } else {
+        setLoading(true);
+      }
+      setError(null);
+
+      try {
+        const result = await fetchPortfolioSnapshot({ force });
+        setSnapshot(result.data);
+        setStale(result.stale);
+        setSource(result.source);
+        setRateLimited(result.rateLimited);
+        setResetAt(result.resetAt);
+
+        const nextEligible = filterEligibleRepos(result.data.repos, GITHUB_OWNER);
+        void loadRepoLanguages(nextEligible, force, result.rateLimited);
+      } catch {
+        setError('Unable to load live GitHub data right now. Please try again in a moment.');
+      } finally {
+        setLoading(false);
+        setRefreshing(false);
+      }
+    },
+    [loadRepoLanguages]
+  );
 
   useEffect(() => {
-    void syncGitHub(false);
-  }, [syncGitHub]);
+    loadPortfolio(false);
+  }, [loadPortfolio]);
 
-  // Keep view state synchronized with browser hash navigation (Back / Forward / Direct links)
+  // Sync modal with URL hash for shareable links & back button
   useEffect(() => {
     const handleHashChange = () => {
-      setRoute(parsePortfolioRoute(window.location.hash));
+      setInspectedRepoName(getRepoSlugFromHash());
     };
     window.addEventListener('hashchange', handleHashChange);
     return () => window.removeEventListener('hashchange', handleHashChange);
   }, []);
 
-  const currentProject = useMemo(() => {
-    if (route.view !== 'project') return null;
-    return projects.find((item) => item.id === route.slug) ?? null;
-  }, [projects, route]);
-
-  const adjacentProjects = useMemo(() => {
-    if (!currentProject) return null;
-    return getAdjacentProjects(projects, currentProject.id);
-  }, [projects, currentProject]);
-
-  // Synchronize document.title and scroll position on route changes
+  // Keyboard shortcut: Ctrl/Cmd + K focuses repository search
   useEffect(() => {
-    if (route.view === 'project') {
-      document.title = currentProject
-        ? `${currentProject.title} — Case Study | ${PROFILE.name}`
-        : `Case Study Not Found | ${PROFILE.name}`;
-      window.scrollTo({ top: 0, behavior: 'auto' });
-      return;
-    }
-
-    document.title = DEFAULT_TITLE;
-    if (route.section && route.section !== 'top') {
-      const targetId = route.section;
-      window.requestAnimationFrame(() => {
-        document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth' });
-      });
-    } else if (route.section === 'top') {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-  }, [route, currentProject]);
-
-  const handleNavigateHomeSection = useCallback((section?: string) => {
-    const targetHash = section && section !== 'top' ? `#${section}` : '#top';
-    if (window.location.hash === targetHash) {
-      setRoute(parsePortfolioRoute(targetHash));
-      if (section && section !== 'top') {
-        document.getElementById(section)?.scrollIntoView({ behavior: 'smooth' });
-      } else {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        setViewMode('bento');
+        requestAnimationFrame(() => {
+          const input = document.getElementById('repo-search') as HTMLInputElement | null;
+          input?.focus();
+          input?.select();
+        });
       }
-      return;
-    }
-    window.location.hash = targetHash;
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
   }, []);
 
-  const filteredProjects = useMemo(
-    () => filterProjectsByCategory(projects, activeCategory),
-    [projects, activeCategory]
+  const eligibleRepos = useMemo(
+    () => filterEligibleRepos(snapshot?.repos ?? [], GITHUB_OWNER),
+    [snapshot]
   );
 
-  const metrics = useMemo(() => computePortfolioMetrics(projects), [projects]);
+  const activityItems = useMemo(() => {
+    const allowed = new Set(eligibleRepos.map((repo) => repo.name));
+    return formatActivityFeed(snapshot?.events ?? [], allowed, GITHUB_OWNER, 6);
+  }, [snapshot, eligibleRepos]);
+
+  const inspectedRepo = useMemo(() => {
+    if (!inspectedRepoName) return null;
+    return (
+      eligibleRepos.find((repo) => repo.name.toLowerCase() === inspectedRepoName.toLowerCase()) ||
+      null
+    );
+  }, [eligibleRepos, inspectedRepoName]);
+
+  const handleSelectRepo = useCallback((repo: GitHubRepo) => {
+    window.location.hash = `#/repo/${encodeURIComponent(repo.name)}`;
+    setInspectedRepoName(repo.name);
+  }, []);
+
+  const handleCloseInspector = useCallback(() => {
+    setInspectedRepoName(null);
+    if (window.location.hash.startsWith('#/repo/')) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  }, []);
+
+  const handleNavigateProfile = useCallback(() => {
+    setViewMode('readme');
+    const target = document.getElementById('projects');
+    target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, []);
+
+  const displayName = snapshot?.profile?.name?.trim() || 'MD Tufaful Ambia';
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-slate-900">
-      <Header
-        isProjectPage={route.view === 'project'}
-        onNavigateHomeSection={handleNavigateHomeSection}
-      />
+    <div className="min-h-screen bg-zinc-50 text-zinc-900 transition-colors duration-200 dark:bg-zinc-950 dark:text-zinc-100">
+      <TopBar displayName={displayName} onNavigateProfile={handleNavigateProfile} />
 
-      <main className="flex-1">
-        {route.view === 'project' ? (
-          <>
-            <CaseStudyPage
-              project={currentProject}
-              adjacent={adjacentProjects}
-              syncStatus={syncStatus}
-              onRefreshGitHub={() => void syncGitHub(true)}
-              onNavigateHomeSection={handleNavigateHomeSection}
-            />
-            <ContactFooter />
-          </>
-        ) : (
-          <>
-            <Hero metrics={metrics} syncStatus={syncStatus} />
+      <main>
+        <HeroSection profile={snapshot?.profile ?? null} />
 
-            <WorkSection
-              projects={filteredProjects}
-              activeCategory={activeCategory}
-              onCategoryChange={setActiveCategory}
-              syncStatus={syncStatus}
-              onRefreshGitHub={() => void syncGitHub(true)}
-            />
+        <ProjectBento
+          repos={eligibleRepos}
+          repoLanguageMaps={repoLanguageMaps}
+          loading={loading && !snapshot}
+          error={error}
+          stale={stale}
+          source={source}
+          rateLimited={rateLimited}
+          resetAt={resetAt}
+          refreshing={refreshing}
+          fetchedAt={snapshot?.fetchedAt ?? null}
+          searchQuery={searchQuery}
+          onSearchChange={setSearchQuery}
+          selectedLanguage={selectedLanguage}
+          onLanguageChange={setSelectedLanguage}
+          sortMode={sortMode}
+          onSortChange={setSortMode}
+          viewMode={viewMode}
+          onViewModeChange={setViewMode}
+          theme={theme}
+          onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
+          onRefresh={() => loadPortfolio(true)}
+          onSelectRepo={handleSelectRepo}
+        />
 
-            <CapabilitiesAndStack />
-
-            <ContactFooter />
-          </>
-        )}
+        <ActivitySection items={activityItems} loading={loading && !snapshot} />
       </main>
+
+      <FooterSection profile={snapshot?.profile ?? null} />
+
+      <RepoInspectorModal
+        repo={inspectedRepo}
+        prefetchedLanguageMap={inspectedRepo ? repoLanguageMaps[inspectedRepo.name] : undefined}
+        onClose={handleCloseInspector}
+      />
     </div>
   );
 }
+
+export default App;
