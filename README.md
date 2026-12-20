@@ -78,6 +78,17 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **35+ business modules**, a **12-sub-tab Enterprise Reports Hub**, and a **pre-built Android APK**.
 - **Highlights:** Courier/COD tracking, Fixed Assets, Warranty Center, camera & USB/Bluetooth barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, and hybrid IndexedDB + PostgreSQL/Supabase sync.
 
+### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
+
+<p>
+  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
+- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
+
 ### 🌐 [tufaful.github.io — Dynamic GitHub Documentation & Portfolio Site](https://github.com/tufaful/tufaful.github.io)
 
 <p>
@@ -103,17 +114,6 @@ Zero-backend, GitBook-inspired **Dynamic GitHub Documentation & Portfolio Portal
 
 Offline-first digital ledger and customer credit manager for **Android 7.0+** crafted in Kotlin 2.0+, Jetpack Compose, Room DB, DataStore, and Material Design 3.
 - **Highlights:** Built for daily shopkeepers with PIN lock protection, lifecycle-aware state handling, ProGuard/R8 release shrinking, MIT license, and automated GitHub Actions APK releases.
-
-### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
-
-<p>
-  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-</p>
-
-Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
-- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
 
 ### 🪪 [AttendGate — Offline Biometric Attendance Terminal](https://github.com/tufaful/AttendGate)
 
@@ -180,7 +180,6 @@ Full-stack corporate HR, attendance, and payroll platform built with React 19, T
 
 - `2026-12-18` · 🔄 Pushed updates to [RentLedger](https://github.com/tufaful/RentLedger)
 - `2026-12-18` · 🚀 Published release **V1.5.0** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
-- `2026-12-18` · 🚀 Published release **V1.1.0** in [Tally-Khata-Pro](https://github.com/tufaful/Tally-Khata-Pro/releases)
 - `2026-12-18` · 🔄 Pushed updates to [Tally-Khata-Pro](https://github.com/tufaful/Tally-Khata-Pro)
 - `2026-12-17` · 🔄 Pushed updates to [Shop-Management-Pro](https://github.com/tufaful/Shop-Management-Pro)
 
@@ -206,7 +205,7 @@ Full-stack corporate HR, attendance, and payroll platform built with React 19, T
 
 <!-- AUTO-UPDATED:START -->
 
-<p align="center"><sub>Last auto-updated: <strong>2026-12-19</strong> via GitHub Actions</sub></p>
+<p align="center"><sub>Last auto-updated: <strong>2026-12-20</strong> via GitHub Actions</sub></p>
 
 <!-- AUTO-UPDATED:END -->
 
