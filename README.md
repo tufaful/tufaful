@@ -67,7 +67,7 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 
 <p>
   <a href="https://github.com/tufaful/Shop-Management-Pro/stargazers"><img src="https://img.shields.io/github/stars/tufaful/Shop-Management-Pro?style=flat-square&logo=github&color=6366F1" alt="Shop Management Pro Stars" /></a>
-  <a href="https://github.com/tufaful/Shop-Management-Pro"><img src="https://img.shields.io/github/languages/top/tufaful/Shop-Management-Pro?style=flat-square&color=E34F26" alt="Shop Management Pro Top Language" /></a>
+  <a href="https://github.com/tufaful/Shop-Management-Pro"><img src="https://img.shields.io/github/languages/top/tufaful/Shop-Management-Pro?style=flat-square&color=CA8A04" alt="Shop Management Pro Top Language" /></a>
   <a href="https://shopmanagementpro.netlify.app/"><img src="https://img.shields.io/badge/NETLIFY_DEMO-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify Demo" /></a>
   <a href="https://tufaful.github.io/Shop-Management-Pro/"><img src="https://img.shields.io/badge/GITHUB_PAGES-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="GitHub Pages Demo" /></a>
   <a href="https://github.com/tufaful/Shop-Management-Pro/blob/main/Shop_Management_Pro_v1.0.0.APK"><img src="https://img.shields.io/badge/ANDROID_APK-v1.0.0-10B981?style=flat-square&logo=android&logoColor=white" alt="Download Android APK" /></a>
@@ -77,17 +77,6 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 
 Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **35+ business modules**, a **12-sub-tab Enterprise Reports Hub**, and a **pre-built Android APK**.
 - **Highlights:** Courier/COD tracking, Fixed Assets, Warranty Center, camera & USB/Bluetooth barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, and hybrid IndexedDB + PostgreSQL/Supabase sync.
-
-### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
-
-<p>
-  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-</p>
-
-Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
-- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
 
 ### 🌐 [tufaful.github.io — Dynamic GitHub Documentation & Portfolio Site](https://github.com/tufaful/tufaful.github.io)
 
@@ -102,6 +91,17 @@ Full-stack corporate HR, attendance, and payroll platform built with React 19, T
 
 Zero-backend, GitBook-inspired **Dynamic GitHub Documentation & Portfolio Portal** powered by Vanilla JS ES Modules and automated GitHub Pages deployment.
 - **Highlights:** Automatically resolves the GitHub owner from the hostname, renders structured README documentation with clean navigation, and is open-sourced under Apache-2.0.
+
+### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
+
+<p>
+  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
+- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
 
 ### 📒 [Tally Khata Pro — Native Android Due Manager](https://github.com/tufaful/Tally-Khata-Pro)
 
@@ -178,6 +178,7 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 <!-- AUTO-ACTIVITY:START -->
 
+- `2026-12-20` · 🚀 Published release **V1.8.0** in [Shop-Management-Pro](https://github.com/tufaful/Shop-Management-Pro/releases)
 - `2026-12-18` · 🔄 Pushed updates to [RentLedger](https://github.com/tufaful/RentLedger)
 - `2026-12-18` · 🚀 Published release **V1.5.0** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
 - `2026-12-18` · 🔄 Pushed updates to [Tally-Khata-Pro](https://github.com/tufaful/Tally-Khata-Pro)
