@@ -194,6 +194,72 @@
   margin: 0.15rem;
 }
 
+.readme-prose details {
+  margin: 1rem 0 1.25rem;
+  border: 1px solid rgb(228 228 231);
+  border-radius: 0.75rem;
+  background-color: rgb(250 250 250);
+  overflow: hidden;
+}
+
+.dark .readme-prose details {
+  border-color: rgb(39 39 42);
+  background-color: rgb(24 24 27 / 0.6);
+}
+
+.readme-prose summary {
+  cursor: pointer;
+  padding: 0.875rem 1.125rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: rgb(24 24 27);
+  transition: background-color 150ms ease;
+  user-select: none;
+}
+
+.dark .readme-prose summary {
+  color: rgb(244 244 245);
+}
+
+.readme-prose summary:hover {
+  background-color: rgb(244 244 245);
+}
+
+.dark .readme-prose summary:hover {
+  background-color: rgb(39 39 42 / 0.6);
+}
+
+.readme-prose summary:focus-visible {
+  outline: 2px solid rgb(59 130 246);
+  outline-offset: -2px;
+}
+
+.readme-prose details[open] > summary {
+  border-bottom: 1px solid rgb(228 228 231);
+}
+
+.dark .readme-prose details[open] > summary {
+  border-bottom-color: rgb(39 39 42);
+}
+
+.readme-prose details > :not(summary) {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.readme-prose details > ul,
+.readme-prose details > ol {
+  padding-left: 2.5rem;
+}
+
+.readme-prose details > :nth-child(2) {
+  margin-top: 1.25rem;
+}
+
+.readme-prose details > :last-child {
+  margin-bottom: 1.25rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

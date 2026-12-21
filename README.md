@@ -63,6 +63,9 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 
 <!-- AUTO-PROJECTS:START -->
 
+<details>
+<summary><strong>Click to expand Project Library (6 repositories)</strong></summary>
+
 ### 🏪 [Shop Management Pro — Flagship ERP, POS & Android APK](https://github.com/tufaful/Shop-Management-Pro)
 
 <p>
@@ -138,6 +141,8 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 100% offline Android rental management & double-entry accounting app (Kotlin, Jetpack Compose, Room) with 15 financial reports, PDF/CSV/XLSX exports, AES-256 encrypted backups, and English/Bengali UI.
 - **Details:** Built with **Kotlin** · Latest release **V1.7.0** · Last updated **2026-12-21**
+
+</details>
 
 <!-- AUTO-PROJECTS:END -->
 

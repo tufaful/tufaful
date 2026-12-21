@@ -255,9 +255,18 @@ export function formatProjectCard(repo, releaseTag, owner = 'tufaful') {
 export function formatProjectsSection(repos, releasesByRepo = {}, owner = 'tufaful') {
   const sorted = sortRepos(repos.filter((repo) => isEligibleRepo(repo, owner)));
   if (sorted.length === 0) return '';
-  return sorted
+  const cards = sorted
     .map((repo) => formatProjectCard(repo, releasesByRepo[repo.name] || null, owner))
     .join('\n\n');
+  const repoLabel = sorted.length === 1 ? 'repository' : 'repositories';
+  return [
+    '<details>',
+    `<summary><strong>Click to expand Project Library (${sorted.length} ${repoLabel})</strong></summary>`,
+    '',
+    cards,
+    '',
+    '</details>',
+  ].join('\n');
 }
 
 export function formatActivitySection(events, allowedRepoNames, owner = 'tufaful', limit = 5) {

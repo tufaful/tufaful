@@ -96,6 +96,9 @@ test('formatProjectsSection preserves curated metadata, auto-formats new repos, 
     'tufaful'
   );
 
+  assert.match(output, /^<details>\n<summary><strong>Click to expand Project Library \(2 repositories\)<\/strong><\/summary>\n\n/);
+  assert.match(output, /\n\n<\/details>$/);
+  assert.doesNotMatch(output, /^<details\s+open/i);
   assert.match(output, /NETLIFY_DEMO/);
   assert.match(output, /Shop Management Pro — Flagship ERP, POS & Android APK/);
   assert.match(output, /\[RentLedger\]\(https:\/\/github\.com\/tufaful\/RentLedger\)/);
@@ -103,6 +106,30 @@ test('formatProjectsSection preserves curated metadata, auto-formats new repos, 
   assert.doesNotMatch(output, /<script>/);
   assert.doesNotMatch(output, /javascript:alert/);
   assert.match(output, /&lt;script&gt;/);
+});
+
+test('formatProjectsSection uses singular repository label when only one repo is eligible', () => {
+  const output = formatProjectsSection(
+    [
+      {
+        name: 'RentLedger',
+        html_url: 'https://github.com/tufaful/RentLedger',
+        description: '100% offline Android rental management app.',
+        language: 'Kotlin',
+        stargazers_count: 1,
+        forks_count: 0,
+        pushed_at: '2026-12-18T17:39:09Z',
+      },
+    ],
+    {},
+    'tufaful'
+  );
+
+  assert.match(
+    output,
+    /^<details>\n<summary><strong>Click to expand Project Library \(1 repository\)<\/strong><\/summary>\n\n/
+  );
+  assert.match(output, /\n\n<\/details>$/);
 });
 
 test('formatActivitySection filters disallowed repos, deduplicates pushes, and respects limit', () => {
