@@ -28,7 +28,7 @@ export const CURATED_PROJECTS = {
     summary:
       'Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **35+ business modules**, a **12-sub-tab Enterprise Reports Hub**, and a **pre-built Android APK**.',
     highlights:
-      'Courier/COD tracking, Fixed Assets, Warranty Center, camera & USB/Bluetooth barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, and hybrid IndexedDB + PostgreSQL/Supabase sync.',
+      'Courier/COD tracking, Fixed Assets, Warranty Center, camera & USB/Bluetooth barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, `scrypt` + TOTP 2FA auth, and offline IndexedDB + self-hosted SQLite (`node:sqlite` WAL) real-time WebSocket sync.',
     extraBadges: [
       {
         href: 'https://shopmanagementpro.netlify.app/',
@@ -79,9 +79,9 @@ export const CURATED_PROJECTS = {
     displayName: 'tufaful.github.io',
     subtitle: 'Dynamic GitHub Documentation & Portfolio Site',
     summary:
-      'Zero-backend, GitBook-inspired **Dynamic GitHub Documentation & Portfolio Portal** powered by Vanilla JS ES Modules and automated GitHub Pages deployment.',
+      'Dynamic **GitHub Documentation & Portfolio Portal** built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, and automated GitHub Pages deployment.',
     highlights:
-      'Automatically resolves the GitHub owner from the hostname, renders structured README documentation with clean navigation, and is open-sourced under Apache-2.0.',
+      'Live GitHub REST API sync with offline snapshot fallback, safe Markdown README rendering (`marked` + `DOMPurify`), language filtering, animated motion transitions, and dark/light theming.',
     showForksBadge: true,
     extraBadges: [
       {

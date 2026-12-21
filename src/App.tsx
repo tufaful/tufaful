@@ -1,225 +1,271 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { TopBar } from './components/TopBar';
-import { HeroSection } from './components/HeroSection';
-import { ProjectBento } from './components/ProjectBento';
-import { ActivitySection } from './components/ActivitySection';
-import { FooterSection } from './components/FooterSection';
-import { RepoInspectorModal } from './components/RepoInspectorModal';
-import type {
-  GitHubRepo,
-  PortfolioSnapshot,
-  RepoLanguageMaps,
-  SnapshotSource,
-  SortMode,
-  ThemeMode,
-  ViewMode,
-} from './types/github';
-import { fetchAllRepoLanguages, fetchPortfolioSnapshot, GITHUB_OWNER } from './utils/githubApi';
-import { filterEligibleRepos, formatActivityFeed } from './utils/githubLogic';
+import { ArrowLeft, Moon, Sun, Volume2, VolumeX } from 'lucide-react';
+import { ArcadeTopBar } from './components/ArcadeTopBar';
+import { GameHub } from './components/GameHub';
+import { SnakeGame } from './components/games/SnakeGame';
+import { Game2048 } from './components/games/Game2048';
+import { MemoryGame } from './components/games/MemoryGame';
+import { TicTacToeGame } from './components/games/TicTacToeGame';
+import { ReflexGame } from './components/games/ReflexGame';
+import { GAME_CATALOG } from './data/gameCatalog';
+import type { GameId, HighScores, Lang, ThemeMode } from './types/games';
+import {
+  DEFAULT_HIGH_SCORES,
+  loadHighScores,
+  loadLang,
+  loadSoundEnabled,
+  loadTheme,
+  saveHighScores,
+  saveLang,
+  saveSoundEnabled,
+  saveTheme,
+} from './utils/scores';
+import { createSoundPlayer } from './utils/sound';
 
-const THEME_STORAGE_KEY = 'tufaful_portfolio_theme_v1';
+const VALID_GAME_IDS = new Set<GameId>(['snake', '2048', 'memory', 'tictactoe', 'reflex']);
 
-function getInitialTheme(): ThemeMode {
-  try {
-    const saved = localStorage.getItem(THEME_STORAGE_KEY);
-    if (saved === 'light' || saved === 'dark') {
-      return saved;
-    }
-  } catch {
-    // Ignore storage access errors
-  }
-  return 'dark';
-}
-
-function getRepoSlugFromHash(): string | null {
-  const hash = window.location.hash || '';
-  const match = hash.match(/^#\/repo\/([^/?#]+)/);
-  return match ? decodeURIComponent(match[1]) : null;
+function getGameFromHash(): GameId | null {
+  const hash = (window.location.hash || '').replace(/^#\/?/, '').trim().toLowerCase();
+  return VALID_GAME_IDS.has(hash as GameId) ? (hash as GameId) : null;
 }
 
 export function App() {
-  const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
-  const [snapshot, setSnapshot] = useState<PortfolioSnapshot | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [refreshing, setRefreshing] = useState(false);
-  const [stale, setStale] = useState(false);
-  const [source, setSource] = useState<SnapshotSource>('live');
-  const [rateLimited, setRateLimited] = useState(false);
-  const [resetAt, setResetAt] = useState<number | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const [activeGame, setActiveGame] = useState<GameId | null>(getGameFromHash);
+  const [theme, setTheme] = useState<ThemeMode>(loadTheme);
+  const [lang, setLang] = useState<Lang>(loadLang);
+  const [soundEnabled, setSoundEnabled] = useState<boolean>(loadSoundEnabled);
+  const [scores, setScores] = useState<HighScores>(loadHighScores);
 
-  const [repoLanguageMaps, setRepoLanguageMaps] = useState<RepoLanguageMaps>({});
-  const [searchQuery, setSearchQuery] = useState('');
-  const [selectedLanguage, setSelectedLanguage] = useState('All');
-  const [sortMode, setSortMode] = useState<SortMode>('stars');
-  const [viewMode, setViewMode] = useState<ViewMode>('bento');
-  const [inspectedRepoName, setInspectedRepoName] = useState<string | null>(getRepoSlugFromHash);
+  const sound = useMemo(() => createSoundPlayer(soundEnabled), [soundEnabled]);
 
-  // Sync Tailwind v4 .dark class on <html>
   useEffect(() => {
-    const root = document.documentElement;
-    root.classList.toggle('dark', theme === 'dark');
-    try {
-      localStorage.setItem(THEME_STORAGE_KEY, theme);
-    } catch {
-      // Ignore storage errors
-    }
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+    saveTheme(theme);
   }, [theme]);
 
-  const loadRepoLanguages = useCallback(
-    async (repos: GitHubRepo[], force = false, skipNetwork = false) => {
-      if (repos.length === 0) return;
-      try {
-        const langResult = await fetchAllRepoLanguages(repos, { force, skipNetwork });
-        if (Object.keys(langResult.repoLanguageMaps).length > 0) {
-          setRepoLanguageMaps(langResult.repoLanguageMaps);
-        }
-      } catch {
-        // Fallback gracefully to primary repo language in ProjectBento
-      }
-    },
-    []
-  );
+  useEffect(() => {
+    saveLang(lang);
+  }, [lang]);
 
-  const loadPortfolio = useCallback(
-    async (force = false) => {
-      if (force) {
-        setRefreshing(true);
+  useEffect(() => {
+    saveSoundEnabled(soundEnabled);
+  }, [soundEnabled]);
+
+  useEffect(() => {
+    saveHighScores(scores);
+  }, [scores]);
+
+  useEffect(() => {
+    const onHashChange = () => setActiveGame(getGameFromHash());
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  const selectGame = useCallback(
+    (gameId: GameId | null) => {
+      sound.tap();
+      setActiveGame(gameId);
+      if (gameId) {
+        window.location.hash = `#/${gameId}`;
       } else {
-        setLoading(true);
+        window.history.replaceState(null, '', window.location.pathname + window.location.search);
       }
-      setError(null);
-
-      try {
-        const result = await fetchPortfolioSnapshot({ force });
-        setSnapshot(result.data);
-        setStale(result.stale);
-        setSource(result.source);
-        setRateLimited(result.rateLimited);
-        setResetAt(result.resetAt);
-
-        const nextEligible = filterEligibleRepos(result.data.repos, GITHUB_OWNER);
-        void loadRepoLanguages(nextEligible, force, result.rateLimited);
-      } catch {
-        setError('Unable to load live GitHub data right now. Please try again in a moment.');
-      } finally {
-        setLoading(false);
-        setRefreshing(false);
-      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     },
-    [loadRepoLanguages]
+    [sound]
   );
 
-  useEffect(() => {
-    loadPortfolio(false);
-  }, [loadPortfolio]);
+  const playRandom = useCallback(() => {
+    const pool = GAME_CATALOG.map((g) => g.id).filter((id) => id !== activeGame);
+    const next = pool[Math.floor(Math.random() * pool.length)] || 'snake';
+    selectGame(next);
+  }, [activeGame, selectGame]);
 
-  // Sync modal with URL hash for shareable links & back button
-  useEffect(() => {
-    const handleHashChange = () => {
-      setInspectedRepoName(getRepoSlugFromHash());
-    };
-    window.addEventListener('hashchange', handleHashChange);
-    return () => window.removeEventListener('hashchange', handleHashChange);
+  const updateSnakeBest = useCallback((value: number) => {
+    setScores((prev) => (value > prev.snakeBest ? { ...prev, snakeBest: value } : prev));
   }, []);
 
-  // Keyboard shortcut: Ctrl/Cmd + K focuses repository search
-  useEffect(() => {
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
-        event.preventDefault();
-        setViewMode('bento');
-        requestAnimationFrame(() => {
-          const input = document.getElementById('repo-search') as HTMLInputElement | null;
-          input?.focus();
-          input?.select();
-        });
+  const update2048Best = useCallback((value: number) => {
+    setScores((prev) => (value > prev.game2048Best ? { ...prev, game2048Best: value } : prev));
+  }, []);
+
+  const updateMemoryBest = useCallback((size: '4x4' | '6x4', moves: number) => {
+    setScores((prev) => {
+      if (size === '4x4') {
+        if (prev.memoryBest4x4 === null || moves < prev.memoryBest4x4) {
+          return { ...prev, memoryBest4x4: moves };
+        }
+        return prev;
       }
-    };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+      if (prev.memoryBest6x4 === null || moves < prev.memoryBest6x4) {
+        return { ...prev, memoryBest6x4: moves };
+      }
+      return prev;
+    });
   }, []);
 
-  const eligibleRepos = useMemo(
-    () => filterEligibleRepos(snapshot?.repos ?? [], GITHUB_OWNER),
-    [snapshot]
-  );
-
-  const activityItems = useMemo(() => {
-    const allowed = new Set(eligibleRepos.map((repo) => repo.name));
-    return formatActivityFeed(snapshot?.events ?? [], allowed, GITHUB_OWNER, 6);
-  }, [snapshot, eligibleRepos]);
-
-  const inspectedRepo = useMemo(() => {
-    if (!inspectedRepoName) return null;
-    return (
-      eligibleRepos.find((repo) => repo.name.toLowerCase() === inspectedRepoName.toLowerCase()) ||
-      null
-    );
-  }, [eligibleRepos, inspectedRepoName]);
-
-  const handleSelectRepo = useCallback((repo: GitHubRepo) => {
-    window.location.hash = `#/repo/${encodeURIComponent(repo.name)}`;
-    setInspectedRepoName(repo.name);
+  const recordTttResult = useCallback((outcome: 'win' | 'draw' | 'loss') => {
+    setScores((prev) => ({
+      ...prev,
+      tttStats: {
+        wins: prev.tttStats.wins + (outcome === 'win' ? 1 : 0),
+        draws: prev.tttStats.draws + (outcome === 'draw' ? 1 : 0),
+        losses: prev.tttStats.losses + (outcome === 'loss' ? 1 : 0),
+      },
+    }));
   }, []);
 
-  const handleCloseInspector = useCallback(() => {
-    setInspectedRepoName(null);
-    if (window.location.hash.startsWith('#/repo/')) {
-      window.history.replaceState(null, '', window.location.pathname + window.location.search);
-    }
+  const updateReflexBestMs = useCallback((avgMs: number) => {
+    setScores((prev) => {
+      if (prev.reflexBestMs === null || avgMs < prev.reflexBestMs) {
+        return { ...prev, reflexBestMs: avgMs };
+      }
+      return prev;
+    });
   }, []);
 
-  const handleNavigateProfile = useCallback(() => {
-    setViewMode('readme');
-    const target = document.getElementById('projects');
-    target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const updateWhackBest = useCallback((value: number) => {
+    setScores((prev) => (value > prev.whackBest ? { ...prev, whackBest: value } : prev));
   }, []);
 
-  const displayName = snapshot?.profile?.name?.trim() || 'MD Tufaful Ambia';
+  const handleResetScores = useCallback(() => {
+    sound.tap();
+    setScores(DEFAULT_HIGH_SCORES);
+  }, [sound]);
+
+  const activeMeta = activeGame
+    ? GAME_CATALOG.find((item) => item.id === activeGame) || null
+    : null;
 
   return (
     <div className="min-h-screen bg-zinc-50 text-zinc-900 transition-colors duration-200 dark:bg-zinc-950 dark:text-zinc-100">
-      <TopBar displayName={displayName} onNavigateProfile={handleNavigateProfile} />
-
-      <main>
-        <HeroSection profile={snapshot?.profile ?? null} />
-
-        <ProjectBento
-          repos={eligibleRepos}
-          repoLanguageMaps={repoLanguageMaps}
-          loading={loading && !snapshot}
-          error={error}
-          stale={stale}
-          source={source}
-          rateLimited={rateLimited}
-          resetAt={resetAt}
-          refreshing={refreshing}
-          fetchedAt={snapshot?.fetchedAt ?? null}
-          searchQuery={searchQuery}
-          onSearchChange={setSearchQuery}
-          selectedLanguage={selectedLanguage}
-          onLanguageChange={setSelectedLanguage}
-          sortMode={sortMode}
-          onSortChange={setSortMode}
-          viewMode={viewMode}
-          onViewModeChange={setViewMode}
-          theme={theme}
-          onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
-          onRefresh={() => loadPortfolio(true)}
-          onSelectRepo={handleSelectRepo}
-        />
-
-        <ActivitySection items={activityItems} loading={loading && !snapshot} />
-      </main>
-
-      <FooterSection profile={snapshot?.profile ?? null} />
-
-      <RepoInspectorModal
-        repo={inspectedRepo}
-        prefetchedLanguageMap={inspectedRepo ? repoLanguageMaps[inspectedRepo.name] : undefined}
-        onClose={handleCloseInspector}
+      <ArcadeTopBar
+        activeGame={activeGame}
+        lang={lang}
+        onSelectGame={selectGame}
+        onPlayRandom={playRandom}
       />
+
+      <main className="pb-16">
+        {!activeGame || !activeMeta ? (
+          <GameHub
+            lang={lang}
+            theme={theme}
+            soundEnabled={soundEnabled}
+            scores={scores}
+            onSelectGame={selectGame}
+            onToggleLang={() => setLang((prev) => (prev === 'bn' ? 'en' : 'bn'))}
+            onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
+            onToggleSound={() => setSoundEnabled((prev) => !prev)}
+            onResetScores={handleResetScores}
+          />
+        ) : (
+          <div className="mx-auto max-w-5xl px-4 pt-8 sm:px-6 lg:px-8">
+            {/* Active Game Header Bar */}
+            <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex items-center gap-4">
+                <button
+                  type="button"
+                  onClick={() => selectGame(null)}
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs font-medium text-zinc-700 whitespace-nowrap transition-colors hover:bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800"
+                >
+                  <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>{lang === 'bn' ? 'সব গেম' : 'All Games'}</span>
+                </button>
+                <div>
+                  <h1 className="font-display text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl dark:text-zinc-50">
+                    {activeMeta.title[lang]}
+                  </h1>
+                  <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                    {activeMeta.controlsHint[lang]}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setLang((prev) => (prev === 'bn' ? 'en' : 'bn'))}
+                  className="cursor-pointer rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs font-semibold text-zinc-700 transition-colors hover:bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800"
+                >
+                  {lang === 'bn' ? 'EN' : 'বাংলা'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSoundEnabled((prev) => !prev)}
+                  aria-label={soundEnabled ? 'Mute sound' : 'Enable sound'}
+                  className="inline-flex cursor-pointer items-center justify-center rounded-lg border border-zinc-200 bg-white p-2 text-zinc-700 transition-colors hover:bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800"
+                >
+                  {soundEnabled ? (
+                    <Volume2 className="h-4 w-4" aria-hidden="true" />
+                  ) : (
+                    <VolumeX className="h-4 w-4" aria-hidden="true" />
+                  )}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
+                  aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+                  className="inline-flex cursor-pointer items-center justify-center rounded-lg border border-zinc-200 bg-white p-2 text-zinc-700 transition-colors hover:bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800"
+                >
+                  {theme === 'dark' ? (
+                    <Sun className="h-4 w-4" aria-hidden="true" />
+                  ) : (
+                    <Moon className="h-4 w-4" aria-hidden="true" />
+                  )}
+                </button>
+              </div>
+            </div>
+
+            {/* Game Stage */}
+            <div className="rounded-2xl border border-zinc-200 bg-white p-5 sm:p-8 dark:border-zinc-800 dark:bg-zinc-900/50">
+              {activeGame === 'snake' && (
+                <SnakeGame
+                  lang={lang}
+                  bestScore={scores.snakeBest}
+                  sound={sound}
+                  onUpdateBest={updateSnakeBest}
+                />
+              )}
+              {activeGame === '2048' && (
+                <Game2048
+                  lang={lang}
+                  bestScore={scores.game2048Best}
+                  sound={sound}
+                  onUpdateBest={update2048Best}
+                />
+              )}
+              {activeGame === 'memory' && (
+                <MemoryGame
+                  lang={lang}
+                  best4x4={scores.memoryBest4x4}
+                  best6x4={scores.memoryBest6x4}
+                  sound={sound}
+                  onUpdateBest={updateMemoryBest}
+                />
+              )}
+              {activeGame === 'tictactoe' && (
+                <TicTacToeGame
+                  lang={lang}
+                  stats={scores.tttStats}
+                  sound={sound}
+                  onRecordResult={recordTttResult}
+                />
+              )}
+              {activeGame === 'reflex' && (
+                <ReflexGame
+                  lang={lang}
+                  bestMs={scores.reflexBestMs}
+                  whackBest={scores.whackBest}
+                  sound={sound}
+                  onUpdateBestMs={updateReflexBestMs}
+                  onUpdateWhackBest={updateWhackBest}
+                />
+              )}
+            </div>
+          </div>
+        )}
+      </main>
     </div>
   );
 }
