@@ -137,7 +137,7 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 </p>
 
 100% offline Android rental management & double-entry accounting app (Kotlin, Jetpack Compose, Room) with 15 financial reports, PDF/CSV/XLSX exports, AES-256 encrypted backups, and English/Bengali UI.
-- **Details:** Built with **Kotlin** · Latest release **V1.6.0** · Last updated **2026-12-20**
+- **Details:** Built with **Kotlin** · Latest release **V1.7.0** · Last updated **2026-12-21**
 
 <!-- AUTO-PROJECTS:END -->
 
@@ -178,11 +178,11 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 <!-- AUTO-ACTIVITY:START -->
 
+- `2026-12-21` · 🚀 Published release **V1.7.0** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
 - `2026-12-20` · 🚀 Published release **V1.6.0** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
 - `2026-12-20` · 🚀 Published release **V1.8.0** in [Shop-Management-Pro](https://github.com/tufaful/Shop-Management-Pro/releases)
 - `2026-12-19` · 🔄 Pushed updates to [tufaful.github.io](https://github.com/tufaful/tufaful.github.io)
 - `2026-12-18` · 🔄 Pushed updates to [RentLedger](https://github.com/tufaful/RentLedger)
-- `2026-12-18` · 🔄 Pushed updates to [Tally-Khata-Pro](https://github.com/tufaful/Tally-Khata-Pro)
 
 <!-- AUTO-ACTIVITY:END -->
 
@@ -206,7 +206,7 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 <!-- AUTO-UPDATED:START -->
 
-<p align="center"><sub>Last auto-updated: <strong>2026-12-20</strong> via GitHub Actions</sub></p>
+<p align="center"><sub>Last auto-updated: <strong>2026-12-21</strong> via GitHub Actions</sub></p>
 
 <!-- AUTO-UPDATED:END -->
 
