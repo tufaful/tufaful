@@ -83,6 +83,18 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **35+ business modules**, a **12-sub-tab Enterprise Reports Hub**, and a **pre-built Android APK**.
 - **Highlights:** Courier/COD tracking, Fixed Assets, Warranty Center, camera & USB/Bluetooth barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, `scrypt` + TOTP 2FA auth, and offline IndexedDB + self-hosted SQLite (`node:sqlite` WAL) real-time WebSocket sync.
 
+### 🪪 [AttendGate — Offline Biometric Attendance Terminal](https://github.com/tufaful/AttendGate)
+
+<p>
+  <a href="https://github.com/tufaful/AttendGate/stargazers"><img src="https://img.shields.io/github/stars/tufaful/AttendGate?style=flat-square&logo=github&color=6366F1" alt="AttendGate Stars" /></a>
+  <a href="https://github.com/tufaful/AttendGate"><img src="https://img.shields.io/github/languages/top/tufaful/AttendGate?style=flat-square&color=7F52FF" alt="AttendGate Top Language" /></a>
+  <a href="https://github.com/tufaful/AttendGate/releases"><img src="https://img.shields.io/github/v/release/tufaful/AttendGate?style=flat-square&color=10B981&label=RELEASE" alt="AttendGate Release" /></a>
+  <a href="https://github.com/tufaful/AttendGate"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+100% offline biometric face recognition and multi-modal attendance kiosk for **Android 7.0+ (API 24+)** built with Kotlin 2.4, FaceNet 512 (TFLite), CameraX, Room DB, and Material 3.
+- **Highlights:** Rich terminal result overlays & animations, anti-spoofing liveness checks, USB OTG fingerprint & rotating HMAC-SHA256 QR fallbacks, bilingual EN/BN voice feedback, 4-role RBAC, ERP/ZKTeco exports, and automated CI lint & APK verification.
+
 ### 🌐 [tufaful.github.io — Dynamic GitHub Documentation & Portfolio Site](https://github.com/tufaful/tufaful.github.io)
 
 <p>
@@ -120,18 +132,6 @@ Full-stack corporate HR, attendance, and payroll platform built with React 19, T
 Offline-first digital ledger and customer credit manager for **Android 7.0+** crafted in Kotlin 2.0+, Jetpack Compose, Room DB, DataStore, and Material Design 3.
 - **Highlights:** Built for daily shopkeepers with PIN lock protection, lifecycle-aware state handling, ProGuard/R8 release shrinking, MIT license, and automated GitHub Actions APK releases.
 
-### 🪪 [AttendGate — Offline Biometric Attendance Terminal](https://github.com/tufaful/AttendGate)
-
-<p>
-  <a href="https://github.com/tufaful/AttendGate/stargazers"><img src="https://img.shields.io/github/stars/tufaful/AttendGate?style=flat-square&logo=github&color=6366F1" alt="AttendGate Stars" /></a>
-  <a href="https://github.com/tufaful/AttendGate"><img src="https://img.shields.io/github/languages/top/tufaful/AttendGate?style=flat-square&color=7F52FF" alt="AttendGate Top Language" /></a>
-  <a href="https://github.com/tufaful/AttendGate/releases"><img src="https://img.shields.io/github/v/release/tufaful/AttendGate?style=flat-square&color=10B981&label=RELEASE" alt="AttendGate Release" /></a>
-  <a href="https://github.com/tufaful/AttendGate"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-</p>
-
-100% offline biometric face recognition and multi-modal attendance kiosk for **Android 7.0+ (API 24+)** built with Kotlin 2.4, FaceNet 512 (TFLite), CameraX, Room DB, and Material 3.
-- **Highlights:** Rich terminal result overlays & animations, anti-spoofing liveness checks, USB OTG fingerprint & rotating HMAC-SHA256 QR fallbacks, bilingual EN/BN voice feedback, 4-role RBAC, ERP/ZKTeco exports, and automated CI lint & APK verification.
-
 ### 🏠 [RentLedger](https://github.com/tufaful/RentLedger)
 
 <p>
@@ -142,7 +142,7 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 </p>
 
 100% offline Android rental management & double-entry accounting app (Kotlin, Jetpack Compose, Room) with 15 financial reports, PDF/CSV/XLSX exports, AES-256 encrypted backups, and English/Bengali UI.
-- **Details:** Built with **Kotlin** · Latest release **V1.7.0** · Last updated **2026-12-21**
+- **Details:** Built with **Kotlin** · Latest release **V1.7.2** · Last updated **2026-12-21**
 
 </details>
 
@@ -185,11 +185,11 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 <!-- AUTO-ACTIVITY:START -->
 
-- `2026-12-21` · 🚀 Published release **V1.7.0** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
-- `2026-12-20` · 🚀 Published release **V1.6.0** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
-- `2026-12-20` · 🚀 Published release **V1.8.0** in [Shop-Management-Pro](https://github.com/tufaful/Shop-Management-Pro/releases)
-- `2026-12-19` · 🔄 Pushed updates to [tufaful.github.io](https://github.com/tufaful/tufaful.github.io)
-- `2026-12-18` · 🔄 Pushed updates to [RentLedger](https://github.com/tufaful/RentLedger)
+- `2026-12-21` · 🚀 Published release **V1.0.1** in [AttendGate](https://github.com/tufaful/AttendGate/releases)
+- `2026-12-21` · 🔄 Pushed updates to [AttendGate](https://github.com/tufaful/AttendGate)
+- `2026-12-21` · 🔄 Pushed updates to [tufaful.github.io](https://github.com/tufaful/tufaful.github.io)
+- `2026-12-21` · 🚀 Published release **V1.7.2** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
+- `2026-12-20` · 🔄 Pushed updates to [tufaful.github.io](https://github.com/tufaful/tufaful.github.io)
 
 <!-- AUTO-ACTIVITY:END -->
 
@@ -213,7 +213,7 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 <!-- AUTO-UPDATED:START -->
 
-<p align="center"><sub>Last auto-updated: <strong>2026-12-21</strong> via GitHub Actions</sub></p>
+<p align="center"><sub>Last auto-updated: <strong>2026-12-22</strong> via GitHub Actions</sub></p>
 
 <!-- AUTO-UPDATED:END -->
 
