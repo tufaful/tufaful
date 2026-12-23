@@ -66,7 +66,7 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 <!-- AUTO-PROJECTS:START -->
 
 <details>
-<summary><strong>Click to expand Project Library (6 repositories)</strong></summary>
+<summary><strong>Click to expand Project Library (7 repositories)</strong></summary>
 
 ### 🏪 [Shop Management Pro — Flagship ERP, POS & Android APK](https://github.com/tufaful/Shop-Management-Pro)
 
@@ -142,7 +142,19 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 </p>
 
 100% offline Android rental management & double-entry accounting app (Kotlin, Jetpack Compose, Room) with 15 financial reports, PDF/CSV/XLSX exports, AES-256 encrypted backups, and English/Bengali UI.
-- **Details:** Built with **Kotlin** · Latest release **V1.7.2** · Last updated **2026-12-21**
+- **Details:** Built with **Kotlin** · Latest release **V1.7.3** · Last updated **2026-12-22**
+
+### 🏠 [Expense Manager](https://github.com/tufaful/Expense-Manager)
+
+<p>
+  <a href="https://github.com/tufaful/Expense-Manager/stargazers"><img src="https://img.shields.io/github/stars/tufaful/Expense-Manager?style=flat-square&logo=github&color=6366F1" alt="Expense Manager Stars" /></a>
+  <a href="https://github.com/tufaful/Expense-Manager"><img src="https://img.shields.io/github/languages/top/tufaful/Expense-Manager?style=flat-square&color=7F52FF" alt="Expense Manager Top Language" /></a>
+  <a href="https://github.com/tufaful/Expense-Manager/releases"><img src="https://img.shields.io/github/v/release/tufaful/Expense-Manager?style=flat-square&color=10B981&label=RELEASE" alt="Expense Manager Release" /></a>
+  <a href="https://github.com/tufaful/Expense-Manager"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+100% offline-first Android Expense Manager built with Kotlin, Jetpack Compose & Room. Features double-entry ledger, progressive running balances, multi-currency budgets, splits, debts, interactive drill-down CSV/XLSX/PDF reports, EN/BN voice & OCR, and AES-256-GCM backups.
+- **Details:** Built with **Kotlin** · Latest release **V1.0.3** · Last updated **2026-12-22**
 
 </details>
 
@@ -185,11 +197,11 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 <!-- AUTO-ACTIVITY:START -->
 
+- `2026-12-23` · 🚀 Published release **V1.0.3** in [AttendGate](https://github.com/tufaful/AttendGate/releases)
+- `2026-12-22` · 🚀 Published release **V1.7.3** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
+- `2026-12-22` · 🔄 Pushed updates to [Expense-Manager](https://github.com/tufaful/Expense-Manager)
+- `2026-12-22` · 🚀 Published release **V1.0.3** in [Expense-Manager](https://github.com/tufaful/Expense-Manager/releases)
 - `2026-12-21` · 🚀 Published release **V1.0.1** in [AttendGate](https://github.com/tufaful/AttendGate/releases)
-- `2026-12-21` · 🔄 Pushed updates to [AttendGate](https://github.com/tufaful/AttendGate)
-- `2026-12-21` · 🔄 Pushed updates to [tufaful.github.io](https://github.com/tufaful/tufaful.github.io)
-- `2026-12-21` · 🚀 Published release **V1.7.2** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
-- `2026-12-20` · 🔄 Pushed updates to [tufaful.github.io](https://github.com/tufaful/tufaful.github.io)
 
 <!-- AUTO-ACTIVITY:END -->
 
@@ -213,7 +225,7 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 <!-- AUTO-UPDATED:START -->
 
-<p align="center"><sub>Last auto-updated: <strong>2026-12-22</strong> via GitHub Actions</sub></p>
+<p align="center"><sub>Last auto-updated: <strong>2026-12-23</strong> via GitHub Actions</sub></p>
 
 <!-- AUTO-UPDATED:END -->
 
