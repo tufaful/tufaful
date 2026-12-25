@@ -66,7 +66,7 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 <!-- AUTO-PROJECTS:START -->
 
 <details>
-<summary><strong>Click to expand Project Library (7 repositories)</strong></summary>
+<summary><strong>Click to expand Project Library (8 repositories)</strong></summary>
 
 ### 🏪 [Shop Management Pro — Flagship ERP, POS & Android APK](https://github.com/tufaful/Shop-Management-Pro)
 
@@ -83,17 +83,6 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **35+ business modules**, a **12-sub-tab Enterprise Reports Hub**, and a **pre-built Android APK**.
 - **Highlights:** Courier/COD tracking, Fixed Assets, Warranty Center, camera & USB/Bluetooth barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, `scrypt` + TOTP 2FA auth, and offline IndexedDB + self-hosted SQLite (`node:sqlite` WAL) real-time WebSocket sync.
 
-### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
-
-<p>
-  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-</p>
-
-Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
-- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
-
 ### 🪪 [AttendGate — Offline Biometric Attendance Terminal](https://github.com/tufaful/AttendGate)
 
 <p>
@@ -105,6 +94,17 @@ Full-stack corporate HR, attendance, and payroll platform built with React 19, T
 
 100% offline biometric face recognition and multi-modal attendance kiosk for **Android 7.0+ (API 24+)** built with Kotlin 2.4, FaceNet 512 (TFLite), CameraX, Room DB, and Material 3.
 - **Highlights:** Rich terminal result overlays & animations, anti-spoofing liveness checks, USB OTG fingerprint & rotating HMAC-SHA256 QR fallbacks, bilingual EN/BN voice feedback, 4-role RBAC, ERP/ZKTeco exports, and automated CI lint & APK verification.
+
+### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
+
+<p>
+  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
+- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
 
 ### 🌐 [tufaful.github.io — Dynamic GitHub Documentation & Portfolio Site](https://github.com/tufaful/tufaful.github.io)
 
@@ -132,6 +132,17 @@ Dynamic **GitHub Documentation & Portfolio Portal** built with React 19, TypeScr
 Offline-first digital ledger and customer credit manager for **Android 7.0+** crafted in Kotlin 2.0+, Jetpack Compose, Room DB, DataStore, and Material Design 3.
 - **Highlights:** Built for daily shopkeepers with PIN lock protection, lifecycle-aware state handling, ProGuard/R8 release shrinking, MIT license, and automated GitHub Actions APK releases.
 
+### 📱 [X Server Pro](https://github.com/tufaful/X-Server-Pro)
+
+<p>
+  <a href="https://github.com/tufaful/X-Server-Pro/stargazers"><img src="https://img.shields.io/github/stars/tufaful/X-Server-Pro?style=flat-square&logo=github&color=6366F1" alt="X Server Pro Stars" /></a>
+  <a href="https://github.com/tufaful/X-Server-Pro"><img src="https://img.shields.io/github/languages/top/tufaful/X-Server-Pro?style=flat-square&color=7F52FF" alt="X Server Pro Top Language" /></a>
+  <a href="https://github.com/tufaful/X-Server-Pro"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+Offline-first embedded HTTP file server & dual-pane web file manager for Android with PIN/cookie auth, upload-only dropbox mode, PDF preview, and EN/BN UI.
+- **Details:** Built with **Kotlin** · Last updated **2026-12-25**
+
 ### 🏠 [Expense Manager](https://github.com/tufaful/Expense-Manager)
 
 <p>
@@ -142,7 +153,7 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 </p>
 
 100% offline-first Android Expense Manager built with Kotlin, Jetpack Compose & Room. Features double-entry ledger, progressive running balances, multi-currency budgets, splits, debts, interactive drill-down CSV/XLSX/PDF reports, EN/BN voice & OCR, and AES-256-GCM backups.
-- **Details:** Built with **Kotlin** · Latest release **V1.0.4** · Last updated **2026-12-23**
+- **Details:** Built with **Kotlin** · Latest release **V1.0.5** · Last updated **2026-12-24**
 
 ### 🏠 [RentLedger](https://github.com/tufaful/RentLedger)
 
@@ -154,7 +165,7 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 </p>
 
 100% offline Android rental management & double-entry accounting app (Kotlin, Jetpack Compose, Room) with 15 financial reports, PDF/CSV/XLSX exports, AES-256 encrypted backups, and English/Bengali UI.
-- **Details:** Built with **Kotlin** · Latest release **V1.7.3** · Last updated **2026-12-22**
+- **Details:** Built with **Kotlin** · Latest release **V1.7.5** · Last updated **2026-12-24**
 
 </details>
 
@@ -197,11 +208,11 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 <!-- AUTO-ACTIVITY:START -->
 
+- `2026-12-24` · 🚀 Published release **V1.0.5** in [Expense-Manager](https://github.com/tufaful/Expense-Manager/releases)
+- `2026-12-24` · 🚀 Published release **V1.7.5** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
+- `2026-12-24` · 🚀 Published release **V1.0.4** in [AttendGate](https://github.com/tufaful/AttendGate/releases)
 - `2026-12-23` · 🚀 Published release **V1.0.4** in [Expense-Manager](https://github.com/tufaful/Expense-Manager/releases)
-- `2026-12-23` · 🚀 Published release **V1.0.3** in [AttendGate](https://github.com/tufaful/AttendGate/releases)
-- `2026-12-23` · 🔄 Pushed updates to [AttendGate](https://github.com/tufaful/AttendGate)
-- `2026-12-22` · 🚀 Published release **V1.7.3** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
-- `2026-12-22` · 🔄 Pushed updates to [Expense-Manager](https://github.com/tufaful/Expense-Manager)
+- `2026-12-23` · 🔄 Pushed updates to [PayrollMS](https://github.com/tufaful/PayrollMS)
 
 <!-- AUTO-ACTIVITY:END -->
 
@@ -225,7 +236,7 @@ Offline-first digital ledger and customer credit manager for **Android 7.0+** cr
 
 <!-- AUTO-UPDATED:START -->
 
-<p align="center"><sub>Last auto-updated: <strong>2026-12-24</strong> via GitHub Actions</sub></p>
+<p align="center"><sub>Last auto-updated: <strong>2026-12-25</strong> via GitHub Actions</sub></p>
 
 <!-- AUTO-UPDATED:END -->
 
