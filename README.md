@@ -66,7 +66,7 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 <!-- AUTO-PROJECTS:START -->
 
 <details>
-<summary><strong>Click to expand Project Library (8 repositories)</strong></summary>
+<summary><strong>Click to expand Project Library (9 repositories)</strong></summary>
 
 ### 🏪 [Shop Management Pro — Flagship ERP, POS & Android APK](https://github.com/tufaful/Shop-Management-Pro)
 
@@ -95,17 +95,6 @@ Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **
 100% offline biometric face recognition and multi-modal attendance kiosk for **Android 7.0+ (API 24+)** built with Kotlin 2.4, FaceNet 512 (TFLite), CameraX, Room DB, and Material 3.
 - **Highlights:** Rich terminal result overlays & animations, anti-spoofing liveness checks, USB OTG fingerprint & rotating HMAC-SHA256 QR fallbacks, bilingual EN/BN voice feedback, 4-role RBAC, ERP/ZKTeco exports, and automated CI lint & APK verification.
 
-### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
-
-<p>
-  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-</p>
-
-Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
-- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
-
 ### 🌐 [tufaful.github.io — Dynamic GitHub Documentation & Portfolio Site](https://github.com/tufaful/tufaful.github.io)
 
 <p>
@@ -120,28 +109,28 @@ Full-stack corporate HR, attendance, and payroll platform built with React 19, T
 Dynamic **GitHub Documentation & Portfolio Portal** built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, and automated GitHub Pages deployment.
 - **Highlights:** Live GitHub REST API sync with offline snapshot fallback, safe Markdown README rendering (`marked` + `DOMPurify`), language filtering, animated motion transitions, and dark/light theming.
 
-### 📒 [Tally Khata Pro — Native Android Due Manager](https://github.com/tufaful/Tally-Khata-Pro)
+### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
 
 <p>
-  <a href="https://github.com/tufaful/Tally-Khata-Pro/stargazers"><img src="https://img.shields.io/github/stars/tufaful/Tally-Khata-Pro?style=flat-square&logo=github&color=6366F1" alt="Tally Khata Pro Stars" /></a>
-  <a href="https://github.com/tufaful/Tally-Khata-Pro"><img src="https://img.shields.io/github/languages/top/tufaful/Tally-Khata-Pro?style=flat-square&color=7F52FF" alt="Tally Khata Pro Top Language" /></a>
-  <a href="https://github.com/tufaful/Tally-Khata-Pro/releases"><img src="https://img.shields.io/github/v/release/tufaful/Tally-Khata-Pro?style=flat-square&color=10B981&label=RELEASE" alt="Tally Khata Pro Release" /></a>
-  <a href="https://github.com/tufaful/Tally-Khata-Pro"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
 </p>
 
-Offline-first digital ledger and customer credit manager for **Android 7.0+** crafted in Kotlin 2.0+, Jetpack Compose, Room DB, DataStore, and Material Design 3.
-- **Highlights:** Built for daily shopkeepers with PIN lock protection, lifecycle-aware state handling, ProGuard/R8 release shrinking, MIT license, and automated GitHub Actions APK releases.
+Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
+- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
 
-### 📱 [X Server Pro](https://github.com/tufaful/X-Server-Pro)
+### 🏠 [TallyNote](https://github.com/tufaful/TallyNote)
 
 <p>
-  <a href="https://github.com/tufaful/X-Server-Pro/stargazers"><img src="https://img.shields.io/github/stars/tufaful/X-Server-Pro?style=flat-square&logo=github&color=6366F1" alt="X Server Pro Stars" /></a>
-  <a href="https://github.com/tufaful/X-Server-Pro"><img src="https://img.shields.io/github/languages/top/tufaful/X-Server-Pro?style=flat-square&color=7F52FF" alt="X Server Pro Top Language" /></a>
-  <a href="https://github.com/tufaful/X-Server-Pro"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+  <a href="https://github.com/tufaful/TallyNote/stargazers"><img src="https://img.shields.io/github/stars/tufaful/TallyNote?style=flat-square&logo=github&color=6366F1" alt="TallyNote Stars" /></a>
+  <a href="https://github.com/tufaful/TallyNote"><img src="https://img.shields.io/github/languages/top/tufaful/TallyNote?style=flat-square&color=7F52FF" alt="TallyNote Top Language" /></a>
+  <a href="https://github.com/tufaful/TallyNote/releases"><img src="https://img.shields.io/github/v/release/tufaful/TallyNote?style=flat-square&color=10B981&label=RELEASE" alt="TallyNote Release" /></a>
+  <a href="https://github.com/tufaful/TallyNote"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
 </p>
 
-Offline-first embedded HTTP file server & dual-pane web file manager for Android with PIN/cookie auth, upload-only dropbox mode, PDF preview, and EN/BN UI.
-- **Details:** Built with **Kotlin** · Last updated **2026-12-25**
+Offline-first Android digital ledger and bookkeeping application for customer accounts, credit management, transactions, payment tracking, digital receipts, financial reports, and secure data backups.
+- **Details:** Built with **Kotlin** · Latest release **v1.1.9** · Last updated **2026-12-30**
 
 ### 🏠 [Expense Manager](https://github.com/tufaful/Expense-Manager)
 
@@ -153,7 +142,7 @@ Offline-first embedded HTTP file server & dual-pane web file manager for Android
 </p>
 
 100% offline-first Android Expense Manager built with Kotlin, Jetpack Compose & Room. Features double-entry ledger, progressive running balances, multi-currency budgets, splits, debts, interactive drill-down CSV/XLSX/PDF reports, EN/BN voice & OCR, and AES-256-GCM backups.
-- **Details:** Built with **Kotlin** · Latest release **V1.0.5** · Last updated **2026-12-24**
+- **Details:** Built with **Kotlin** · Latest release **V1.0.7** · Last updated **2026-12-30**
 
 ### 🏠 [RentLedger](https://github.com/tufaful/RentLedger)
 
@@ -165,7 +154,31 @@ Offline-first embedded HTTP file server & dual-pane web file manager for Android
 </p>
 
 100% offline Android rental management & double-entry accounting app (Kotlin, Jetpack Compose, Room) with 15 financial reports, PDF/CSV/XLSX exports, AES-256 encrypted backups, and English/Bengali UI.
-- **Details:** Built with **Kotlin** · Latest release **V1.7.5** · Last updated **2026-12-24**
+- **Details:** Built with **Kotlin** · Latest release **V1.7.7** · Last updated **2026-12-30**
+
+### 📱 [X Server Pro](https://github.com/tufaful/X-Server-Pro)
+
+<p>
+  <a href="https://github.com/tufaful/X-Server-Pro/stargazers"><img src="https://img.shields.io/github/stars/tufaful/X-Server-Pro?style=flat-square&logo=github&color=6366F1" alt="X Server Pro Stars" /></a>
+  <a href="https://github.com/tufaful/X-Server-Pro"><img src="https://img.shields.io/github/languages/top/tufaful/X-Server-Pro?style=flat-square&color=7F52FF" alt="X Server Pro Top Language" /></a>
+  <a href="https://github.com/tufaful/X-Server-Pro/releases"><img src="https://img.shields.io/github/v/release/tufaful/X-Server-Pro?style=flat-square&color=10B981&label=RELEASE" alt="X Server Pro Release" /></a>
+  <a href="https://github.com/tufaful/X-Server-Pro"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+Offline-first embedded HTTP file server & dual-pane web file manager for Android with PIN/cookie auth, upload-only dropbox mode, PDF preview, and EN/BN UI.
+- **Details:** Built with **Kotlin** · Latest release **V1.0.2** · Last updated **2026-12-27**
+
+### 📱 [HTML Studio](https://github.com/tufaful/HTML-Studio)
+
+<p>
+  <a href="https://github.com/tufaful/HTML-Studio/stargazers"><img src="https://img.shields.io/github/stars/tufaful/HTML-Studio?style=flat-square&logo=github&color=6366F1" alt="HTML Studio Stars" /></a>
+  <a href="https://github.com/tufaful/HTML-Studio"><img src="https://img.shields.io/github/languages/top/tufaful/HTML-Studio?style=flat-square&color=7F52FF" alt="HTML Studio Top Language" /></a>
+  <a href="https://github.com/tufaful/HTML-Studio/releases"><img src="https://img.shields.io/github/v/release/tufaful/HTML-Studio?style=flat-square&color=10B981&label=RELEASE" alt="HTML Studio Release" /></a>
+  <a href="https://github.com/tufaful/HTML-Studio"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+HTML Studio is an offline-first Android web IDE for building, editing, previewing, and exporting HTML, CSS, JavaScript, JSON, and Markdown projects directly on your phone or tablet.
+- **Details:** Built with **Kotlin** · Latest release **v1.0.2** · Last updated **2026-12-25**
 
 </details>
 
@@ -208,11 +221,11 @@ Offline-first embedded HTTP file server & dual-pane web file manager for Android
 
 <!-- AUTO-ACTIVITY:START -->
 
-- `2026-12-24` · 🚀 Published release **V1.0.5** in [Expense-Manager](https://github.com/tufaful/Expense-Manager/releases)
-- `2026-12-24` · 🚀 Published release **V1.7.5** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
-- `2026-12-24` · 🚀 Published release **V1.0.4** in [AttendGate](https://github.com/tufaful/AttendGate/releases)
-- `2026-12-23` · 🚀 Published release **V1.0.4** in [Expense-Manager](https://github.com/tufaful/Expense-Manager/releases)
-- `2026-12-23` · 🔄 Pushed updates to [PayrollMS](https://github.com/tufaful/PayrollMS)
+- `2026-12-30` · 🚀 Published release **v1.1.9** in [TallyNote](https://github.com/tufaful/TallyNote/releases)
+- `2026-12-30` · 🚀 Published release **V1.0.7** in [Expense-Manager](https://github.com/tufaful/Expense-Manager/releases)
+- `2026-12-30` · 🚀 Published release **V1.7.7** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
+- `2026-12-30` · 🚀 Published release **V1.0.7** in [AttendGate](https://github.com/tufaful/AttendGate/releases)
+- `2026-12-29` · 🚀 Published release **V1.7.6** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
 
 <!-- AUTO-ACTIVITY:END -->
 
@@ -236,7 +249,7 @@ Offline-first embedded HTTP file server & dual-pane web file manager for Android
 
 <!-- AUTO-UPDATED:START -->
 
-<p align="center"><sub>Last auto-updated: <strong>2026-12-25</strong> via GitHub Actions</sub></p>
+<p align="center"><sub>Last auto-updated: <strong>2026-12-30</strong> via GitHub Actions</sub></p>
 
 <!-- AUTO-UPDATED:END -->
 
