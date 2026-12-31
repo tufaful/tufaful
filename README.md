@@ -83,6 +83,17 @@ Hi! I'm **MD Tufaful Ambia**, a **Full-Stack Web & Mobile App Developer** from B
 Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **35+ business modules**, a **12-sub-tab Enterprise Reports Hub**, and a **pre-built Android APK**.
 - **Highlights:** Courier/COD tracking, Fixed Assets, Warranty Center, camera & USB/Bluetooth barcode/QR billing, split payments (Cash, Bank, MFS), thermal receipt printing (58mm/80mm), bilingual EN/BN UI, `scrypt` + TOTP 2FA auth, and offline IndexedDB + self-hosted SQLite (`node:sqlite` WAL) real-time WebSocket sync.
 
+### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
+
+<p>
+  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
+  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
+- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
+
 ### 🪪 [AttendGate — Offline Biometric Attendance Terminal](https://github.com/tufaful/AttendGate)
 
 <p>
@@ -108,17 +119,6 @@ Enterprise offline-first POS, inventory, invoicing, and retail ERP suite with **
 
 Dynamic **GitHub Documentation & Portfolio Portal** built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, and automated GitHub Pages deployment.
 - **Highlights:** Live GitHub REST API sync with offline snapshot fallback, safe Markdown README rendering (`marked` + `DOMPurify`), language filtering, animated motion transitions, and dark/light theming.
-
-### 🏢 [PayrollMS — Corporate HR & Payroll Suite (ZKTeco Ready)](https://github.com/tufaful/PayrollMS)
-
-<p>
-  <a href="https://github.com/tufaful/PayrollMS/stargazers"><img src="https://img.shields.io/github/stars/tufaful/PayrollMS?style=flat-square&logo=github&color=6366F1" alt="PayrollMS Stars" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/github/languages/top/tufaful/PayrollMS?style=flat-square&color=3178C6" alt="PayrollMS Top Language" /></a>
-  <a href="https://github.com/tufaful/PayrollMS"><img src="https://img.shields.io/badge/SOURCE_CODE-1E293B?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-</p>
-
-Full-stack corporate HR, attendance, and payroll platform built with React 19, TypeScript 7.0, Vite 8.3, Tailwind CSS 4.3, Express, Node.js 22.5+ (`node:sqlite`), and Docker.
-- **Highlights:** Built-in **ZKTeco `attlog` biometric parser**, shift rosters, overtime & bonus calculators, 14-view HR analytics, multi-sheet Excel exports (ExcelJS & SheetJS), and granular RBAC.
 
 ### 🏠 [TallyNote](https://github.com/tufaful/TallyNote)
 
@@ -221,11 +221,11 @@ HTML Studio is an offline-first Android web IDE for building, editing, previewin
 
 <!-- AUTO-ACTIVITY:START -->
 
+- `2026-12-30` · 🚀 Published release **V1.8.4** in [Shop-Management-Pro](https://github.com/tufaful/Shop-Management-Pro/releases)
 - `2026-12-30` · 🚀 Published release **v1.1.9** in [TallyNote](https://github.com/tufaful/TallyNote/releases)
+- `2026-12-30` · 🔄 Pushed updates to [TallyNote](https://github.com/tufaful/TallyNote)
 - `2026-12-30` · 🚀 Published release **V1.0.7** in [Expense-Manager](https://github.com/tufaful/Expense-Manager/releases)
 - `2026-12-30` · 🚀 Published release **V1.7.7** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
-- `2026-12-30` · 🚀 Published release **V1.0.7** in [AttendGate](https://github.com/tufaful/AttendGate/releases)
-- `2026-12-29` · 🚀 Published release **V1.7.6** in [RentLedger](https://github.com/tufaful/RentLedger/releases)
 
 <!-- AUTO-ACTIVITY:END -->
 
@@ -249,7 +249,7 @@ HTML Studio is an offline-first Android web IDE for building, editing, previewin
 
 <!-- AUTO-UPDATED:START -->
 
-<p align="center"><sub>Last auto-updated: <strong>2026-12-30</strong> via GitHub Actions</sub></p>
+<p align="center"><sub>Last auto-updated: <strong>2026-12-31</strong> via GitHub Actions</sub></p>
 
 <!-- AUTO-UPDATED:END -->
 
